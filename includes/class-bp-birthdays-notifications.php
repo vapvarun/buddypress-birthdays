@@ -1033,11 +1033,12 @@ class BP_Birthdays_Notifications {
 		$birthdays = array();
 
 		if ( $results ) {
+			cache_users( array_map( 'absint', wp_list_pluck( $results, 'user_id' ) ) );
 			foreach ( $results as $row ) {
-				// GDPR: skip members who opted out of showing their birthday.
-				// This single gate excludes them from greeting emails, activity
-				// posts, BuddyPress notifications and the admin summary at once.
-				if ( BP_Birthdays_Helpers::is_user_opted_out( $row['user_id'] ) ) {
+				// Skip members who opted out of showing their birthday (GDPR), and
+				// pending, spammed or role-less accounts. This single gate covers
+				// greeting emails, activity posts, notifications and the admin summary.
+				if ( BP_Birthdays_Helpers::is_user_opted_out( $row['user_id'] ) || ! BP_Birthdays_Helpers::is_active_member( $row['user_id'] ) ) {
 					continue;
 				}
 
