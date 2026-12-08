@@ -58,6 +58,16 @@ add_filter( 'bb_birthday_user_opted_out', function ( $opted_out, $user_id ) {
 }, 10, 2 );
 ```
 
+### bb_birthdays_is_active_member
+
+Whether an account counts as an active member, so its birthday is shown and celebrated. By default an account counts when it is activated, not marked as spam and has a role on the site. Return true to include an account the default leaves out, or false to leave out more, such as members who have not logged in for a year. Since 2.5.2.
+
+```php
+add_filter( 'bb_birthdays_is_active_member', function ( $active, $user_id ) {
+    return $active;
+}, 10, 2 );
+```
+
 ## Admin
 
 ### bp_birthdays_admin_capability

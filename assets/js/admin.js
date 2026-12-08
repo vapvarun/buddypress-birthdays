@@ -137,6 +137,13 @@
 		}
 	}
 
+	// Greyed-out fields still hold the admin's choices: send them on save.
+	// A disabled field is left out of the POST, so an option changed in the
+	// same save that turns its switch off would otherwise keep its old value.
+	$( document ).on( 'submit', 'form', function () {
+		$( this ).find( 'tr.disabled' ).find( 'input, select, textarea' ).prop( 'disabled', false );
+	} );
+
 	function wireToggle( name, dependentClass ) {
 		var $toggle = $( 'input[name="' + name + '"]' );
 		if ( ! $toggle.length ) {

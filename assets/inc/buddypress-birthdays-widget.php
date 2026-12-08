@@ -647,7 +647,7 @@ class Widget_Buddypress_Birthdays extends WP_Widget {
 		// One query each instead of one per member for the reads below: user meta (opt-out and
 		// BuddyPress visibility levels), the viewer's friendships, and BuddyBoss visibility rows.
 		// Bounded by the same candidate pool as the prime above.
-		update_meta_cache( 'user', $members );
+		cache_users( array_map( 'absint', (array) $members ) );
 		if ( $current_user_id && bp_is_active( 'friends' ) && method_exists( 'BP_Friends_Friendship', 'update_bp_friends_cache' ) ) {
 			BP_Friends_Friendship::update_bp_friends_cache( $current_user_id, $members );
 		}
@@ -711,8 +711,8 @@ class Widget_Buddypress_Birthdays extends WP_Widget {
 					$birth_year       = (int) $birth_date->format( 'Y' );
 					$years_old        = $celebration_year - $birth_year;
 
-					// GDPR: skip members who opted out of showing their birthday.
-					if ( class_exists( 'BP_Birthdays_Helpers' ) && BP_Birthdays_Helpers::is_user_opted_out( $user_id ) ) {
+					// Skip members who opted out (GDPR) and pending, spammed or role-less accounts.
+					if ( BP_Birthdays_Helpers::is_user_opted_out( $user_id ) || ! BP_Birthdays_Helpers::is_active_member( $user_id ) ) {
 						continue;
 					}
 

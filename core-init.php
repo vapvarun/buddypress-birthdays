@@ -54,12 +54,15 @@ function bb_enqueue_core_assets() {
 }
 
 /**
- * Load the assets in the page head where we already know a list renders
- * (the shortcode in the main post), or where a site forces it.
+ * Load the assets in the page head where a list can render: a widget area
+ * holds the Birthdays widget, or the main post uses the shortcode. The head
+ * copy prints before the site's Additional CSS and child theme styles, so
+ * their rules keep winning over the plugin's.
  */
 function bb_maybe_enqueue_core_assets() {
 	$post = get_post();
-	$load = is_singular() && $post && has_shortcode( $post->post_content, 'bp_birthdays' );
+	$load = is_active_widget( false, false, 'buddypress_birthdays' )
+		|| ( is_singular() && $post && has_shortcode( $post->post_content, 'bp_birthdays' ) );
 
 	/**
 	 * Filters whether the birthday assets load in the head of the current page.
@@ -67,7 +70,7 @@ function bb_maybe_enqueue_core_assets() {
 	 * The widget and shortcode enqueue them on render anyway; return true for
 	 * markup the plugin cannot see (cached fragments, page builders).
 	 *
-	 * @param bool $load Whether to load. Default true only on a post using the shortcode.
+	 * @param bool $load Whether to load. Default true when the widget is placed or the post uses the shortcode.
 	 */
 	if ( apply_filters( 'bb_core_load_assets', $load ) ) {
 		bb_enqueue_core_assets();

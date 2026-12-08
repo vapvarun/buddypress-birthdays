@@ -532,4 +532,36 @@ class BP_Birthdays_Helpers {
 		 */
 		return (bool) apply_filters( 'bb_birthday_user_opted_out', $opted_out, $user_id );
 	}
+
+	/**
+	 * Whether an account is an active member of this site.
+	 *
+	 * Active means activated, not marked as spam, and holding a role on this
+	 * site. Pending, spammed and role-less accounts get no birthday listing,
+	 * greeting, activity post or notification. Prime the users first with
+	 * cache_users() when testing many.
+	 *
+	 * @since 2.5.2
+	 *
+	 * @param int $user_id The member ID to test.
+	 * @return bool True when the member's birthday may be celebrated.
+	 */
+	public static function is_active_member( $user_id ) {
+		$user   = get_userdata( absint( $user_id ) );
+		$active = $user && 0 === (int) $user->user_status && ! empty( $user->roles );
+
+		/**
+		 * Filter whether a member counts as active for birthdays.
+		 *
+		 * Return true to include an account the default rule leaves out, or
+		 * false to exclude more (for example members who have not logged in
+		 * for a year).
+		 *
+		 * @since 2.5.2
+		 *
+		 * @param bool $active  Whether the member is active.
+		 * @param int  $user_id The member ID being tested.
+		 */
+		return (bool) apply_filters( 'bb_birthdays_is_active_member', $active, absint( $user_id ) );
+	}
 }
