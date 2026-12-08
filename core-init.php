@@ -98,7 +98,7 @@ function bb_birthdays_shortcode( $atts ) {
 	$raw  = (array) $atts;
 	$atts = shortcode_atts(
 		array(
-			'title'                => __( 'Upcoming Birthdays', 'buddypress-birthdays' ),
+			'title'                => __( 'Upcoming Birthdays', 'birthday-widget-for-buddypress' ),
 			'limit'                => 5,
 			'show_age'             => 'yes',
 			'show_message_button'  => 'yes',
@@ -118,7 +118,7 @@ function bb_birthdays_shortcode( $atts ) {
 
 	// Check if widget class exists.
 	if ( ! class_exists( 'Widget_Buddypress_Birthdays' ) ) {
-		return '<p>' . esc_html__( 'Birthday widget not available.', 'buddypress-birthdays' ) . '</p>';
+		return '<p>' . esc_html__( 'Birthday widget not available.', 'birthday-widget-for-buddypress' ) . '</p>';
 	}
 
 	// No field_name attribute: use the General tab's Default Birthday Field.
@@ -200,7 +200,7 @@ function bb_debug_widget_loading() {
 		'BuddyPress'      => defined( 'BP_VERSION' ) ? BP_VERSION : 'not active',
 	);
 
-	echo '<div class="bp-feedback info"><p><strong>' . esc_html__( 'Birthday Widget debug', 'buddypress-birthdays' ) . '</strong><br>';
+	echo '<div class="bp-feedback info"><p><strong>' . esc_html__( 'Birthday Widget debug', 'birthday-widget-for-buddypress' ) . '</strong><br>';
 	foreach ( $rows as $label => $value ) {
 		echo esc_html( $label . ': ' . $value ) . '<br>';
 	}
@@ -345,7 +345,7 @@ function bb_render_member_privacy_field() {
 	?>
 	<label for="bb-birthday-hidden" class="bb-birthday-privacy-label">
 		<input type="checkbox" name="bb_birthday_hidden" id="bb-birthday-hidden" value="yes" <?php checked( $is_hidden ); ?> />
-		<?php esc_html_e( 'Hide my birthday everywhere on this site (widgets, activity, notifications and emails).', 'buddypress-birthdays' ); ?>
+		<?php esc_html_e( 'Hide my birthday everywhere on this site (widgets, activity, notifications and emails).', 'birthday-widget-for-buddypress' ); ?>
 	</label>
 	<?php
 }

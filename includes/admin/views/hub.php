@@ -62,7 +62,7 @@ $bbd_plugin_count = count( $bbd_plugins );
 		<div class="bbd-page-header__title">
 			<span class="dashicons dashicons-lightbulb" aria-hidden="true"></span>
 			<div>
-				<h1><?php esc_html_e( 'WB Plugins', 'buddypress-birthdays' ); ?></h1>
+				<h1><?php esc_html_e( 'WB Plugins', 'birthday-widget-for-buddypress' ); ?></h1>
 				<p class="bbd-page-header__subtitle">
 					<?php
 					echo esc_html(
@@ -72,7 +72,7 @@ $bbd_plugin_count = count( $bbd_plugins );
 								'%d Wbcom plugin active on this site.',
 								'%d Wbcom plugins active on this site.',
 								$bbd_plugin_count,
-								'buddypress-birthdays'
+								'birthday-widget-for-buddypress'
 							),
 							$bbd_plugin_count
 						)
@@ -88,9 +88,9 @@ $bbd_plugin_count = count( $bbd_plugins );
 			<span class="bbd-empty-state__icon" aria-hidden="true">
 				<span class="dashicons dashicons-lightbulb"></span>
 			</span>
-			<p class="bbd-empty-state__title"><?php esc_html_e( 'No Wbcom plugins attached to this hub yet', 'buddypress-birthdays' ); ?></p>
+			<p class="bbd-empty-state__title"><?php esc_html_e( 'No Wbcom plugins attached to this hub yet', 'birthday-widget-for-buddypress' ); ?></p>
 			<p class="bbd-empty-state__desc">
-				<?php esc_html_e( 'Activate one or more Wbcom plugins and they will appear here automatically.', 'buddypress-birthdays' ); ?>
+				<?php esc_html_e( 'Activate one or more Wbcom plugins and they will appear here automatically.', 'birthday-widget-for-buddypress' ); ?>
 			</p>
 		</div>
 	<?php else : ?>
@@ -105,7 +105,7 @@ $bbd_plugin_count = count( $bbd_plugins );
 						<span class="bbd-hub-card__subtitle"><?php echo esc_html( $bbd_p['page_title'] ); ?></span>
 					<?php endif; ?>
 					<span class="bbd-hub-card__cta">
-						<?php esc_html_e( 'Open settings', 'buddypress-birthdays' ); ?>
+						<?php esc_html_e( 'Open settings', 'birthday-widget-for-buddypress' ); ?>
 						<span class="dashicons dashicons-arrow-right-alt" aria-hidden="true"></span>
 					</span>
 				</a>
@@ -115,15 +115,15 @@ $bbd_plugin_count = count( $bbd_plugins );
 
 	<div class="bbd-card bbd-card--spaced">
 		<div class="bbd-card__head">
-			<p class="bbd-card__title"><?php esc_html_e( 'About WB Plugins', 'buddypress-birthdays' ); ?></p>
+			<p class="bbd-card__title"><?php esc_html_e( 'About WB Plugins', 'birthday-widget-for-buddypress' ); ?></p>
 		</div>
 		<div class="bbd-card__body">
 			<p class="bbd-card__lead">
-				<?php esc_html_e( 'This hub is the single entry point for every Wbcom Designs plugin installed on your site. Each plugin lives on its own page under this menu and keeps its own settings, licence, and data.', 'buddypress-birthdays' ); ?>
+				<?php esc_html_e( 'This hub is the single entry point for every Wbcom Designs plugin installed on your site. Each plugin lives on its own page under this menu and keeps its own settings, licence, and data.', 'birthday-widget-for-buddypress' ); ?>
 			</p>
 			<p>
 				<a href="https://wbcomdesigns.com/" target="_blank" rel="noopener noreferrer">
-					<?php esc_html_e( 'Visit wbcomdesigns.com for more plugins and themes →', 'buddypress-birthdays' ); ?>
+					<?php esc_html_e( 'Visit wbcomdesigns.com for more plugins and themes →', 'birthday-widget-for-buddypress' ); ?>
 				</a>
 			</p>
 		</div>

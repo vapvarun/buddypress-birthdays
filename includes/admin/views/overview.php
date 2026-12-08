@@ -62,8 +62,8 @@ $bbd_display_url  = $page_url . '&tab=display';
 	<div class="bbd-notice bbd-notice--warn">
 		<span class="dashicons dashicons-warning" aria-hidden="true"></span>
 		<span>
-			<?php esc_html_e( 'This site has no date field for birthdays yet. Add a Date Selector field under Users > Profile Fields, then pick it here so emails, activity posts, and notifications know where to read from.', 'buddypress-birthdays' ); ?>
-			<a href="<?php echo esc_url( $bbd_general_url ); ?>" class="bbd-inline-hint"><?php esc_html_e( 'Set it now', 'buddypress-birthdays' ); ?></a>
+			<?php esc_html_e( 'This site has no date field for birthdays yet. Add a Date Selector field under Users > Profile Fields, then pick it here so emails, activity posts, and notifications know where to read from.', 'birthday-widget-for-buddypress' ); ?>
+			<a href="<?php echo esc_url( $bbd_general_url ); ?>" class="bbd-inline-hint"><?php esc_html_e( 'Set it now', 'birthday-widget-for-buddypress' ); ?></a>
 		</span>
 	</div>
 <?php elseif ( $bbd_field_is_fallback ) : ?>
@@ -73,128 +73,128 @@ $bbd_display_url  = $page_url . '&tab=display';
 			<?php
 			printf(
 				/* translators: %s: xProfile field name, e.g. "Birthday". */
-				esc_html__( 'Using %s, the first date field on this site. Birthdays already work; pick a different field only if this is the wrong one.', 'buddypress-birthdays' ),
+				esc_html__( 'Using %s, the first date field on this site. Birthdays already work; pick a different field only if this is the wrong one.', 'birthday-widget-for-buddypress' ),
 				'<strong>' . esc_html( $bbd_field_label ) . '</strong>'
 			);
 			?>
-			<a href="<?php echo esc_url( $bbd_general_url ); ?>" class="bbd-inline-hint"><?php esc_html_e( 'Pick a field', 'buddypress-birthdays' ); ?></a>
+			<a href="<?php echo esc_url( $bbd_general_url ); ?>" class="bbd-inline-hint"><?php esc_html_e( 'Pick a field', 'birthday-widget-for-buddypress' ); ?></a>
 		</span>
 	</div>
 <?php endif; ?>
 
 <div class="bbd-stats-grid">
 	<div class="bbd-stat">
-		<p class="bbd-stat__label"><?php esc_html_e( 'Birthday Field', 'buddypress-birthdays' ); ?></p>
+		<p class="bbd-stat__label"><?php esc_html_e( 'Birthday Field', 'birthday-widget-for-buddypress' ); ?></p>
 		<p class="bbd-stat__value">
 			<?php
 			if ( '' !== $bbd_field_label ) {
 				echo esc_html( $bbd_field_label );
 			} else {
-				echo esc_html__( 'Not set', 'buddypress-birthdays' );
+				echo esc_html__( 'Not set', 'birthday-widget-for-buddypress' );
 			}
 			?>
 		</p>
-		<p class="bbd-stat__trend"><?php esc_html_e( 'xProfile field used for birthdays', 'buddypress-birthdays' ); ?></p>
+		<p class="bbd-stat__trend"><?php esc_html_e( 'xProfile field used for birthdays', 'birthday-widget-for-buddypress' ); ?></p>
 	</div>
 	<div class="bbd-stat">
-		<p class="bbd-stat__label"><?php esc_html_e( 'Available Date Fields', 'buddypress-birthdays' ); ?></p>
+		<p class="bbd-stat__label"><?php esc_html_e( 'Available Date Fields', 'birthday-widget-for-buddypress' ); ?></p>
 		<p class="bbd-stat__value"><?php echo esc_html( number_format_i18n( $bbd_field_count ) ); ?></p>
-		<p class="bbd-stat__trend"><?php esc_html_e( 'Datebox / birthdate xProfile fields', 'buddypress-birthdays' ); ?></p>
+		<p class="bbd-stat__trend"><?php esc_html_e( 'Datebox / birthdate xProfile fields', 'birthday-widget-for-buddypress' ); ?></p>
 	</div>
 	<div class="bbd-stat">
-		<p class="bbd-stat__label"><?php esc_html_e( 'Channels On', 'buddypress-birthdays' ); ?></p>
+		<p class="bbd-stat__label"><?php esc_html_e( 'Channels On', 'birthday-widget-for-buddypress' ); ?></p>
 		<p class="bbd-stat__value"><?php echo esc_html( number_format_i18n( $bbd_channels_on ) ); ?> / 3</p>
-		<p class="bbd-stat__trend"><?php esc_html_e( 'Email, activity, notifications', 'buddypress-birthdays' ); ?></p>
+		<p class="bbd-stat__trend"><?php esc_html_e( 'Email, activity, notifications', 'birthday-widget-for-buddypress' ); ?></p>
 	</div>
 	<div class="bbd-stat">
-		<p class="bbd-stat__label"><?php esc_html_e( 'Cache Duration', 'buddypress-birthdays' ); ?></p>
+		<p class="bbd-stat__label"><?php esc_html_e( 'Cache Duration', 'birthday-widget-for-buddypress' ); ?></p>
 		<p class="bbd-stat__value">
 			<?php
 			echo esc_html(
 				sprintf(
 					/* translators: %s: number of minutes */
-					_n( '%s min', '%s min', $bbd_cache_minutes, 'buddypress-birthdays' ),
+					_n( '%s min', '%s min', $bbd_cache_minutes, 'birthday-widget-for-buddypress' ),
 					number_format_i18n( $bbd_cache_minutes )
 				)
 			);
 			?>
 		</p>
-		<p class="bbd-stat__trend"><?php esc_html_e( 'How long birthday data is cached', 'buddypress-birthdays' ); ?></p>
+		<p class="bbd-stat__trend"><?php esc_html_e( 'How long birthday data is cached', 'birthday-widget-for-buddypress' ); ?></p>
 	</div>
 </div>
 
 <div class="bbd-card">
 	<div class="bbd-card__head">
-		<p class="bbd-card__title"><?php esc_html_e( 'Current Configuration', 'buddypress-birthdays' ); ?></p>
-		<p class="bbd-card__desc"><?php esc_html_e( 'What happens right now on member birthdays.', 'buddypress-birthdays' ); ?></p>
+		<p class="bbd-card__title"><?php esc_html_e( 'Current Configuration', 'birthday-widget-for-buddypress' ); ?></p>
+		<p class="bbd-card__desc"><?php esc_html_e( 'What happens right now on member birthdays.', 'birthday-widget-for-buddypress' ); ?></p>
 	</div>
 	<table class="form-table">
 		<tr>
-			<th scope="row"><?php esc_html_e( 'Birthday emails', 'buddypress-birthdays' ); ?></th>
+			<th scope="row"><?php esc_html_e( 'Birthday emails', 'birthday-widget-for-buddypress' ); ?></th>
 			<td>
 				<?php if ( $bbd_email_on ) : ?>
-					<span class="bbd-status bbd-status--on"><?php esc_html_e( 'On: members get a greeting email on their birthday', 'buddypress-birthdays' ); ?></span>
+					<span class="bbd-status bbd-status--on"><?php esc_html_e( 'On: members get a greeting email on their birthday', 'birthday-widget-for-buddypress' ); ?></span>
 				<?php else : ?>
-					<span class="bbd-status bbd-status--off"><?php esc_html_e( 'Off', 'buddypress-birthdays' ); ?></span>
-					<a href="<?php echo esc_url( $bbd_email_url ); ?>" class="bbd-inline-hint"><?php esc_html_e( 'Turn on', 'buddypress-birthdays' ); ?></a>
+					<span class="bbd-status bbd-status--off"><?php esc_html_e( 'Off', 'birthday-widget-for-buddypress' ); ?></span>
+					<a href="<?php echo esc_url( $bbd_email_url ); ?>" class="bbd-inline-hint"><?php esc_html_e( 'Turn on', 'birthday-widget-for-buddypress' ); ?></a>
 				<?php endif; ?>
 			</td>
 		</tr>
 		<tr>
-			<th scope="row"><?php esc_html_e( 'Admin summary email', 'buddypress-birthdays' ); ?></th>
+			<th scope="row"><?php esc_html_e( 'Admin summary email', 'birthday-widget-for-buddypress' ); ?></th>
 			<td>
 				<?php if ( $bbd_admin_email_on ) : ?>
-					<span class="bbd-status bbd-status--on"><?php esc_html_e( 'On: a daily summary of birthdays is emailed to the admin', 'buddypress-birthdays' ); ?></span>
+					<span class="bbd-status bbd-status--on"><?php esc_html_e( 'On: a daily summary of birthdays is emailed to the admin', 'birthday-widget-for-buddypress' ); ?></span>
 				<?php else : ?>
-					<span class="bbd-status bbd-status--off"><?php esc_html_e( 'Off', 'buddypress-birthdays' ); ?></span>
-					<a href="<?php echo esc_url( $bbd_email_url ); ?>" class="bbd-inline-hint"><?php esc_html_e( 'Turn on', 'buddypress-birthdays' ); ?></a>
+					<span class="bbd-status bbd-status--off"><?php esc_html_e( 'Off', 'birthday-widget-for-buddypress' ); ?></span>
+					<a href="<?php echo esc_url( $bbd_email_url ); ?>" class="bbd-inline-hint"><?php esc_html_e( 'Turn on', 'birthday-widget-for-buddypress' ); ?></a>
 				<?php endif; ?>
 			</td>
 		</tr>
 		<tr>
-			<th scope="row"><?php esc_html_e( 'Activity feed posts', 'buddypress-birthdays' ); ?></th>
+			<th scope="row"><?php esc_html_e( 'Activity feed posts', 'birthday-widget-for-buddypress' ); ?></th>
 			<td>
 				<?php if ( $bbd_activity_on ) : ?>
-					<span class="bbd-status bbd-status--on"><?php esc_html_e( 'On: a post is added to the activity feed on each birthday', 'buddypress-birthdays' ); ?></span>
+					<span class="bbd-status bbd-status--on"><?php esc_html_e( 'On: a post is added to the activity feed on each birthday', 'birthday-widget-for-buddypress' ); ?></span>
 				<?php elseif ( ! $bbd_activity_component ) : ?>
-					<span class="bbd-status bbd-status--off"><?php esc_html_e( 'Off: the BuddyPress Activity component is inactive', 'buddypress-birthdays' ); ?></span>
+					<span class="bbd-status bbd-status--off"><?php esc_html_e( 'Off: the BuddyPress Activity component is inactive', 'birthday-widget-for-buddypress' ); ?></span>
 				<?php else : ?>
-					<span class="bbd-status bbd-status--off"><?php esc_html_e( 'Off', 'buddypress-birthdays' ); ?></span>
-					<a href="<?php echo esc_url( $bbd_activity_url ); ?>" class="bbd-inline-hint"><?php esc_html_e( 'Turn on', 'buddypress-birthdays' ); ?></a>
+					<span class="bbd-status bbd-status--off"><?php esc_html_e( 'Off', 'birthday-widget-for-buddypress' ); ?></span>
+					<a href="<?php echo esc_url( $bbd_activity_url ); ?>" class="bbd-inline-hint"><?php esc_html_e( 'Turn on', 'birthday-widget-for-buddypress' ); ?></a>
 				<?php endif; ?>
 			</td>
 		</tr>
 		<tr>
-			<th scope="row"><?php esc_html_e( 'BuddyPress notifications', 'buddypress-birthdays' ); ?></th>
+			<th scope="row"><?php esc_html_e( 'BuddyPress notifications', 'birthday-widget-for-buddypress' ); ?></th>
 			<td>
 				<?php if ( $bbd_notification_on ) : ?>
-					<span class="bbd-status bbd-status--on"><?php esc_html_e( 'On: members are notified about birthdays', 'buddypress-birthdays' ); ?></span>
+					<span class="bbd-status bbd-status--on"><?php esc_html_e( 'On: members are notified about birthdays', 'birthday-widget-for-buddypress' ); ?></span>
 				<?php elseif ( ! $bbd_notif_component ) : ?>
-					<span class="bbd-status bbd-status--off"><?php esc_html_e( 'Off: the BuddyPress Notifications component is inactive', 'buddypress-birthdays' ); ?></span>
+					<span class="bbd-status bbd-status--off"><?php esc_html_e( 'Off: the BuddyPress Notifications component is inactive', 'birthday-widget-for-buddypress' ); ?></span>
 				<?php else : ?>
-					<span class="bbd-status bbd-status--off"><?php esc_html_e( 'Off', 'buddypress-birthdays' ); ?></span>
-					<a href="<?php echo esc_url( $bbd_notif_url ); ?>" class="bbd-inline-hint"><?php esc_html_e( 'Turn on', 'buddypress-birthdays' ); ?></a>
+					<span class="bbd-status bbd-status--off"><?php esc_html_e( 'Off', 'birthday-widget-for-buddypress' ); ?></span>
+					<a href="<?php echo esc_url( $bbd_notif_url ); ?>" class="bbd-inline-hint"><?php esc_html_e( 'Turn on', 'birthday-widget-for-buddypress' ); ?></a>
 				<?php endif; ?>
 			</td>
 		</tr>
 		<tr>
-			<th scope="row"><?php esc_html_e( 'Display extras', 'buddypress-birthdays' ); ?></th>
+			<th scope="row"><?php esc_html_e( 'Display extras', 'birthday-widget-for-buddypress' ); ?></th>
 			<td>
 				<?php if ( $bbd_confetti_on || $bbd_zodiac_on ) : ?>
 					<span class="bbd-status bbd-status--on">
 						<?php
 						if ( $bbd_confetti_on && $bbd_zodiac_on ) {
-							esc_html_e( 'Confetti animation and zodiac signs are on', 'buddypress-birthdays' );
+							esc_html_e( 'Confetti animation and zodiac signs are on', 'birthday-widget-for-buddypress' );
 						} elseif ( $bbd_confetti_on ) {
-							esc_html_e( 'Confetti animation is on', 'buddypress-birthdays' );
+							esc_html_e( 'Confetti animation is on', 'birthday-widget-for-buddypress' );
 						} else {
-							esc_html_e( 'Zodiac signs are on', 'buddypress-birthdays' );
+							esc_html_e( 'Zodiac signs are on', 'birthday-widget-for-buddypress' );
 						}
 						?>
 					</span>
 				<?php else : ?>
-					<span class="bbd-status bbd-status--off"><?php esc_html_e( 'Off', 'buddypress-birthdays' ); ?></span>
-					<a href="<?php echo esc_url( $bbd_display_url ); ?>" class="bbd-inline-hint"><?php esc_html_e( 'Configure', 'buddypress-birthdays' ); ?></a>
+					<span class="bbd-status bbd-status--off"><?php esc_html_e( 'Off', 'birthday-widget-for-buddypress' ); ?></span>
+					<a href="<?php echo esc_url( $bbd_display_url ); ?>" class="bbd-inline-hint"><?php esc_html_e( 'Configure', 'birthday-widget-for-buddypress' ); ?></a>
 				<?php endif; ?>
 			</td>
 		</tr>
@@ -203,21 +203,21 @@ $bbd_display_url  = $page_url . '&tab=display';
 
 <div class="bbd-card">
 	<div class="bbd-card__head">
-		<p class="bbd-card__title"><?php esc_html_e( 'Quick Actions', 'buddypress-birthdays' ); ?></p>
+		<p class="bbd-card__title"><?php esc_html_e( 'Quick Actions', 'birthday-widget-for-buddypress' ); ?></p>
 	</div>
 	<div class="bbd-card__body">
 		<div class="bbd-save-bar bbd-save-bar--wrap">
 			<a href="<?php echo esc_url( $bbd_general_url ); ?>" class="bbd-btn bbd-btn-secondary">
 				<span class="dashicons dashicons-admin-generic" aria-hidden="true"></span>
-				<?php esc_html_e( 'General Settings', 'buddypress-birthdays' ); ?>
+				<?php esc_html_e( 'General Settings', 'birthday-widget-for-buddypress' ); ?>
 			</a>
 			<a href="<?php echo esc_url( $bbd_email_url ); ?>" class="bbd-btn bbd-btn-secondary">
 				<span class="dashicons dashicons-email" aria-hidden="true"></span>
-				<?php esc_html_e( 'Email Notifications', 'buddypress-birthdays' ); ?>
+				<?php esc_html_e( 'Email Notifications', 'birthday-widget-for-buddypress' ); ?>
 			</a>
 			<a href="<?php echo esc_url( $bbd_notif_url ); ?>" class="bbd-btn bbd-btn-secondary">
 				<span class="dashicons dashicons-bell" aria-hidden="true"></span>
-				<?php esc_html_e( 'Notifications', 'buddypress-birthdays' ); ?>
+				<?php esc_html_e( 'Notifications', 'birthday-widget-for-buddypress' ); ?>
 			</a>
 		</div>
 	</div>

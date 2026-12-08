@@ -49,32 +49,32 @@ class BP_Birthdays_Admin_Panel {
 	public static function get_tabs() {
 		$tabs = array(
 			'overview'      => array(
-				'label' => __( 'Overview', 'buddypress-birthdays' ),
+				'label' => __( 'Overview', 'birthday-widget-for-buddypress' ),
 				'icon'  => 'dashicons-chart-bar',
 				'group' => 'main',
 			),
 			'general'       => array(
-				'label' => __( 'General', 'buddypress-birthdays' ),
+				'label' => __( 'General', 'birthday-widget-for-buddypress' ),
 				'icon'  => 'dashicons-admin-generic',
 				'group' => 'settings',
 			),
 			'email'         => array(
-				'label' => __( 'Email Notifications', 'buddypress-birthdays' ),
+				'label' => __( 'Email Notifications', 'birthday-widget-for-buddypress' ),
 				'icon'  => 'dashicons-email',
 				'group' => 'settings',
 			),
 			'activity'      => array(
-				'label' => __( 'Activity Feed', 'buddypress-birthdays' ),
+				'label' => __( 'Activity Feed', 'birthday-widget-for-buddypress' ),
 				'icon'  => 'dashicons-buddicons-activity',
 				'group' => 'settings',
 			),
 			'notifications' => array(
-				'label' => __( 'Notifications', 'buddypress-birthdays' ),
+				'label' => __( 'Notifications', 'birthday-widget-for-buddypress' ),
 				'icon'  => 'dashicons-bell',
 				'group' => 'settings',
 			),
 			'display'       => array(
-				'label' => __( 'Display', 'buddypress-birthdays' ),
+				'label' => __( 'Display', 'birthday-widget-for-buddypress' ),
 				'icon'  => 'dashicons-visibility',
 				'group' => 'settings',
 			),
@@ -88,7 +88,7 @@ class BP_Birthdays_Admin_Panel {
 		 * never accidentally drop it, mirroring the sibling plugins.
 		 */
 		$tabs['discover'] = array(
-			'label' => __( 'Discover', 'buddypress-birthdays' ),
+			'label' => __( 'Discover', 'birthday-widget-for-buddypress' ),
 			'icon'  => 'dashicons-products',
 			'group' => 'discover',
 		);
@@ -142,8 +142,8 @@ class BP_Birthdays_Admin_Panel {
 		// $GLOBALS['submenu']['wbcomplugins'].
 		if ( empty( $GLOBALS['admin_page_hooks']['wbcomplugins'] ) ) {
 			add_menu_page(
-				esc_html__( 'WB Plugins', 'buddypress-birthdays' ),
-				esc_html__( 'WB Plugins', 'buddypress-birthdays' ),
+				esc_html__( 'WB Plugins', 'birthday-widget-for-buddypress' ),
+				esc_html__( 'WB Plugins', 'birthday-widget-for-buddypress' ),
 				$cap,
 				'wbcomplugins',
 				array( $this, 'render_hub' ),
@@ -155,7 +155,7 @@ class BP_Birthdays_Admin_Panel {
 		add_submenu_page(
 			'wbcomplugins',
 			esc_html( 'Birthday Widget for BuddyPress' ),
-			esc_html__( 'Birthdays', 'buddypress-birthdays' ),
+			esc_html__( 'Birthdays', 'birthday-widget-for-buddypress' ),
 			$cap,
 			self::MENU_SLUG,
 			array( $this, 'render_page' )
@@ -264,11 +264,11 @@ class BP_Birthdays_Admin_Panel {
 			array(
 				'ajaxUrl' => admin_url( 'admin-ajax.php' ),
 				'i18n'    => array(
-					'saved'           => __( 'Settings saved.', 'buddypress-birthdays' ),
-					'saveFailed'      => __( 'Could not save. Please try again.', 'buddypress-birthdays' ),
-					'confirmDanger'   => __( 'Are you sure? This cannot be undone.', 'buddypress-birthdays' ),
-					'confirmContinue' => __( 'Continue', 'buddypress-birthdays' ),
-					'confirmCancel'   => __( 'Cancel', 'buddypress-birthdays' ),
+					'saved'           => __( 'Settings saved.', 'birthday-widget-for-buddypress' ),
+					'saveFailed'      => __( 'Could not save. Please try again.', 'birthday-widget-for-buddypress' ),
+					'confirmDanger'   => __( 'Are you sure? This cannot be undone.', 'birthday-widget-for-buddypress' ),
+					'confirmContinue' => __( 'Continue', 'birthday-widget-for-buddypress' ),
+					'confirmCancel'   => __( 'Cancel', 'birthday-widget-for-buddypress' ),
 				),
 			)
 		);

@@ -1,6 +1,6 @@
 {
-  "domain": "buddypress-birthdays",
-  "potFile": "languages/buddypress-birthdays.pot",
+  "domain": "birthday-widget-for-buddypress",
+  "potFile": "languages/birthday-widget-for-buddypress.pot",
   "languagesDir": "languages",
   "engine": "claude",
   "model": "haiku",

@@ -6,10 +6,10 @@ Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.1
 Requires Plugins: buddypress
-Stable tag: 2.5.2
+Stable tag: 2.5.3
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
-Text Domain: buddypress-birthdays
+Text Domain: birthday-widget-for-buddypress
 Domain Path: /languages
 
 Show the upcoming birthdays of your BuddyPress members in a widget, block-widget area or shortcode, so your community never misses a celebration.
@@ -242,6 +242,10 @@ No. Every widget mode fetches a bounded, batch-primed candidate pool instead of 
 4. Discover tab linking to other free Wbcom Designs community plugins.
 
 == Changelog ==
+
+= 2.5.3 - December 2026 =
+
+* Fix      - Translations from WordPress.org now load for the plugin, which uses birthday-widget-for-buddypress as its text domain.
 
 = 2.5.2 - December 2026 =
 

@@ -33,25 +33,25 @@ foreach ( $bbd_rendered_keys as $bbd_rendered_key ) :
 <?php if ( ! $bbd_notif_active ) : ?>
 	<div class="bbd-notice bbd-notice--warn">
 		<span class="dashicons dashicons-warning" aria-hidden="true"></span>
-		<span><?php esc_html_e( 'The BuddyPress Notifications component is not active. Enable it in BuddyPress → Settings → Components to use this feature.', 'buddypress-birthdays' ); ?></span>
+		<span><?php esc_html_e( 'The BuddyPress Notifications component is not active. Enable it in BuddyPress → Settings → Components to use this feature.', 'birthday-widget-for-buddypress' ); ?></span>
 	</div>
 <?php endif; ?>
 
 <?php if ( $bbd_friends_only && ! ( function_exists( 'bp_is_active' ) && bp_is_active( 'friends' ) ) ) : ?>
 	<div class="bbd-notice bbd-notice--warn">
 		<span class="dashicons dashicons-warning" aria-hidden="true"></span>
-		<span><?php esc_html_e( 'Notify Friends Only is on, but the BuddyPress Friends component is not active, so no birthday notifications are sent. Enable Friend Connections in BuddyPress → Settings → Components, or turn Notify Friends Only off to notify all members.', 'buddypress-birthdays' ); ?></span>
+		<span><?php esc_html_e( 'Notify Friends Only is on, but the BuddyPress Friends component is not active, so no birthday notifications are sent. Enable Friend Connections in BuddyPress → Settings → Components, or turn Notify Friends Only off to notify all members.', 'birthday-widget-for-buddypress' ); ?></span>
 	</div>
 <?php endif; ?>
 
 <div class="bbd-card">
 	<div class="bbd-card__head">
-		<p class="bbd-card__title"><?php esc_html_e( 'Birthday Notifications', 'buddypress-birthdays' ); ?></p>
-		<p class="bbd-card__desc"><?php esc_html_e( 'Send members a BuddyPress notification so they know about a birthday and can send their wishes.', 'buddypress-birthdays' ); ?></p>
+		<p class="bbd-card__title"><?php esc_html_e( 'Birthday Notifications', 'birthday-widget-for-buddypress' ); ?></p>
+		<p class="bbd-card__desc"><?php esc_html_e( 'Send members a BuddyPress notification so they know about a birthday and can send their wishes.', 'birthday-widget-for-buddypress' ); ?></p>
 	</div>
 	<table class="form-table">
 		<tr>
-			<th scope="row"><?php esc_html_e( 'Enable Notifications', 'buddypress-birthdays' ); ?></th>
+			<th scope="row"><?php esc_html_e( 'Enable Notifications', 'birthday-widget-for-buddypress' ); ?></th>
 			<td>
 				<label>
 					<input type="hidden" name="<?php echo esc_attr( $bbd_option ); ?>[notification_enabled]" value="0"<?php disabled( ! $bbd_notif_active ); ?>>
@@ -60,12 +60,12 @@ foreach ( $bbd_rendered_keys as $bbd_rendered_key ) :
 							value="1"
 							<?php checked( $bbd_notif_on ); ?>
 							<?php disabled( ! $bbd_notif_active ); ?>>
-					<?php esc_html_e( 'Send BuddyPress notifications about member birthdays', 'buddypress-birthdays' ); ?>
+					<?php esc_html_e( 'Send BuddyPress notifications about member birthdays', 'birthday-widget-for-buddypress' ); ?>
 				</label>
 			</td>
 		</tr>
 		<tr class="notification-dependent">
-			<th scope="row"><?php esc_html_e( 'Who to Notify', 'buddypress-birthdays' ); ?></th>
+			<th scope="row"><?php esc_html_e( 'Who to Notify', 'birthday-widget-for-buddypress' ); ?></th>
 			<td>
 				<label>
 					<input type="hidden" name="<?php echo esc_attr( $bbd_option ); ?>[notification_friends_only]" value="0">
@@ -73,16 +73,16 @@ foreach ( $bbd_rendered_keys as $bbd_rendered_key ) :
 							name="<?php echo esc_attr( $bbd_option ); ?>[notification_friends_only]"
 							value="1"
 							<?php checked( $bbd_friends_only ); ?>>
-					<?php esc_html_e( 'Only notify friends of the birthday member', 'buddypress-birthdays' ); ?>
+					<?php esc_html_e( 'Only notify friends of the birthday member', 'birthday-widget-for-buddypress' ); ?>
 				</label>
 				<p class="description">
-					<?php esc_html_e( 'If unchecked, all members are notified.', 'buddypress-birthdays' ); ?>
+					<?php esc_html_e( 'If unchecked, all members are notified.', 'birthday-widget-for-buddypress' ); ?>
 				</p>
 			</td>
 		</tr>
 		<tr class="notification-dependent">
 			<th scope="row">
-				<label for="notification_text"><?php esc_html_e( 'Notification Text', 'buddypress-birthdays' ); ?></label>
+				<label for="notification_text"><?php esc_html_e( 'Notification Text', 'birthday-widget-for-buddypress' ); ?></label>
 			</th>
 			<td>
 				<input type="text"
@@ -91,7 +91,7 @@ foreach ( $bbd_rendered_keys as $bbd_rendered_key ) :
 						value="<?php echo esc_attr( isset( $settings['notification_text'] ) ? $settings['notification_text'] : '' ); ?>"
 						class="large-text">
 				<p class="description">
-					<?php esc_html_e( 'Available placeholder: {name}', 'buddypress-birthdays' ); ?>
+					<?php esc_html_e( 'Available placeholder: {name}', 'birthday-widget-for-buddypress' ); ?>
 				</p>
 			</td>
 		</tr>
