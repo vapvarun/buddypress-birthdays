@@ -6,7 +6,7 @@ Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.1
 Requires Plugins: buddypress
-Stable tag: 2.5.1
+Stable tag: 2.5.2
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 Text Domain: buddypress-birthdays
@@ -242,6 +242,13 @@ No. Every widget mode fetches a bounded, batch-primed candidate pool instead of 
 4. Discover tab linking to other free Wbcom Designs community plugins.
 
 == Changelog ==
+
+= 2.5.2 - December 2026 =
+
+* Fix      - Birthday widgets, the shortcode, greeting emails, activity posts and notifications skip accounts that are not activated, are marked as spam or have no role on the site.
+* Fix      - The widget stylesheet loads in the page head again, so your theme's Additional CSS and child theme styles can restyle the widget.
+* Fix      - Settings you change in the same save that turns off their switch are saved, instead of returning to the old value when the switch is turned back on.
+* Dev      - New bb_birthdays_is_active_member filter decides which accounts count as active members.
 
 = 2.5.1 - November 2026 =
 
