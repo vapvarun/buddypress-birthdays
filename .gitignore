@@ -28,3 +28,6 @@ marketing/
 # Generated admin bundles - grunt output, nothing enqueues them.
 assets/css/admin.min.css
 assets/js/admin.min.js
+
+# Composer dev tools (CI installs them; never committed or shipped)
+vendor/

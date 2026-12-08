@@ -24,7 +24,7 @@ git archive HEAD | tar -x -C "$STAGE"
 git ls-files > "$SCRATCH/tracked.txt"
 
 # Production PHP deps, in the scratch copy only (composer.json is distignored afterwards).
-if grep -qE '"require"[[:space:]]*:' composer.json && command -v composer >/dev/null; then
+if grep -q '"require"' composer.json && command -v composer >/dev/null; then
 	( cd "$STAGE" && composer install --no-dev --optimize-autoloader --quiet )
 fi
 
