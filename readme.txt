@@ -249,6 +249,7 @@ No. Every widget mode fetches a bounded, batch-primed candidate pool instead of 
 * Fix      - The widget stylesheet loads in the page head again, so your theme's Additional CSS and child theme styles can restyle the widget.
 * Fix      - Settings you change in the same save that turns off their switch are saved, instead of returning to the old value when the switch is turned back on.
 * Dev      - New bb_birthdays_is_active_member filter decides which accounts count as active members.
+* Compat   - The download now installs into the same birthday-widget-for-buddypress folder as WordPress.org, and a second copy in another folder is skipped instead of stopping the site with an error.
 
 = 2.5.1 - November 2026 =
 
