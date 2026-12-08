@@ -6,7 +6,7 @@
  * Version: 2.5.2
  * Author: Wbcom Designs
  * Author URI: https://wbcomdesigns.com/
- * Text Domain: buddypress-birthdays
+ * Text Domain: birthday-widget-for-buddypress
  * Domain Path: /languages
  * License: GPLv3
  * License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -42,7 +42,7 @@ if ( ! function_exists( 'bb_birthdays_load_textdomain' ) ) {
 	 * this call the bundled .mo files are never loaded.
 	 */
 	function bb_birthdays_load_textdomain() {
-		load_plugin_textdomain( 'buddypress-birthdays', false, dirname( plugin_basename( __FILE__ ) ) . '/languages' );
+		load_plugin_textdomain( 'birthday-widget-for-buddypress', false, dirname( plugin_basename( __FILE__ ) ) . '/languages' );
 	}
 }
 add_action( 'init', 'bb_birthdays_load_textdomain' );
@@ -76,7 +76,7 @@ if ( ! function_exists( 'bb_birthdays_xprofile_notice' ) ) {
 		$url = admin_url( 'options-general.php?page=bp-components' );
 		echo '<div class="notice notice-warning"><p>'
 		/* translators: %s: BuddyPress component settings link. */
-		. sprintf( wp_kses_post( __( 'The Birthday Widget needs the BuddyPress Extended Profiles component, which is off. Turn it on under %s to use the birthday widget, shortcode and notifications.', 'buddypress-birthdays' ) ), '<a href="' . esc_url( $url ) . '">' . esc_html__( 'Settings > BuddyPress', 'buddypress-birthdays' ) . '</a>' )
+		. sprintf( wp_kses_post( __( 'The Birthday Widget needs the BuddyPress Extended Profiles component, which is off. Turn it on under %s to use the birthday widget, shortcode and notifications.', 'birthday-widget-for-buddypress' ) ), '<a href="' . esc_url( $url ) . '">' . esc_html__( 'Settings > BuddyPress', 'birthday-widget-for-buddypress' ) . '</a>' )
 		. '</p></div>';
 	}
 }
@@ -201,7 +201,7 @@ if ( ! function_exists( 'bb_dependent_plugin_notice' ) ) {
 
 		echo '<div class="error"><p>'
 		/* translators: %1$s: Wbcom Designs - Birthday Widget for BuddyPress, %2$s: BuddyPress */
-		. sprintf( esc_html__( '%1$s is ineffective as it requires %2$s to be installed and active.', 'buddypress-birthdays' ), '<strong>' . esc_html( $bb_plugin ) . '</strong>', '<strong>' . esc_html( $bp_plugin ) . '</strong>' )
+		. sprintf( esc_html__( '%1$s is ineffective as it requires %2$s to be installed and active.', 'birthday-widget-for-buddypress' ), '<strong>' . esc_html( $bb_plugin ) . '</strong>', '<strong>' . esc_html( $bp_plugin ) . '</strong>' )
 		. '</p></div>';
 
 		// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Just checking if parameter exists to hide activation notice.

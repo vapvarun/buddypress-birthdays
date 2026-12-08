@@ -66,7 +66,7 @@ Owners of BuddyPress or BuddyBoss communities who want members to notice and cel
 
 ## For developers
 
-- Prefix: functions `bb_*`, classes `BP_Birthdays_*`, options `bp_birthdays_*`. Text domain: `buddypress-birthdays`.
+- Prefix: functions `bb_*`, classes `BP_Birthdays_*`, options `bp_birthdays_*`. Text domain: `birthday-widget-for-buddypress`.
 - Hooks: filters only, such as `bp_birthdays_display_timezone`, `bp_birthdays_admin_capability`, `bb_birthday_user_opted_out` and the widget candidate filters. See the [hooks and filters guide](https://docs.wbcomdesigns.com/bp-family/buddypress-birthdays/developer-guide/hooks-and-filters/).
 - No REST endpoints, blocks, AJAX actions, WP-CLI commands or custom tables. The plugin only reads BuddyPress profile tables.
 - Cached lists live in the `bp_birthdays` object cache group.

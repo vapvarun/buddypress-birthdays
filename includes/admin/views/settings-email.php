@@ -30,12 +30,12 @@ foreach ( $bbd_rendered_keys as $bbd_rendered_key ) :
 
 <div class="bbd-card">
 	<div class="bbd-card__head">
-		<p class="bbd-card__title"><?php esc_html_e( 'Birthday Greeting Emails', 'buddypress-birthdays' ); ?></p>
-		<p class="bbd-card__desc"><?php esc_html_e( 'Send members an automatic greeting on their birthday. The subject and message are managed in BuddyPress Emails.', 'buddypress-birthdays' ); ?></p>
+		<p class="bbd-card__title"><?php esc_html_e( 'Birthday Greeting Emails', 'birthday-widget-for-buddypress' ); ?></p>
+		<p class="bbd-card__desc"><?php esc_html_e( 'Send members an automatic greeting on their birthday. The subject and message are managed in BuddyPress Emails.', 'birthday-widget-for-buddypress' ); ?></p>
 	</div>
 	<table class="form-table">
 		<tr>
-			<th scope="row"><?php esc_html_e( 'Enable Birthday Emails', 'buddypress-birthdays' ); ?></th>
+			<th scope="row"><?php esc_html_e( 'Enable Birthday Emails', 'birthday-widget-for-buddypress' ); ?></th>
 			<td>
 				<label>
 					<input type="hidden" name="<?php echo esc_attr( $bbd_option ); ?>[email_enabled]" value="0">
@@ -43,19 +43,19 @@ foreach ( $bbd_rendered_keys as $bbd_rendered_key ) :
 							name="<?php echo esc_attr( $bbd_option ); ?>[email_enabled]"
 							value="1"
 							<?php checked( $bbd_email_on ); ?>>
-					<?php esc_html_e( 'Send automatic birthday greeting emails to members', 'buddypress-birthdays' ); ?>
+					<?php esc_html_e( 'Send automatic birthday greeting emails to members', 'birthday-widget-for-buddypress' ); ?>
 				</label>
 			</td>
 		</tr>
 		<tr class="email-dependent">
-			<th scope="row"><?php esc_html_e( 'Customize Email Content', 'buddypress-birthdays' ); ?></th>
+			<th scope="row"><?php esc_html_e( 'Customize Email Content', 'birthday-widget-for-buddypress' ); ?></th>
 			<td>
 				<p>
 					<?php
 					printf(
 						wp_kses(
 							/* translators: %s: URL to BuddyPress Emails admin page. */
-							__( 'Birthday email content is managed in <a href="%s">BuddyPress Emails</a>. Look for <strong>"Birthday Greeting"</strong> to customize the subject and message.', 'buddypress-birthdays' ),
+							__( 'Birthday email content is managed in <a href="%s">BuddyPress Emails</a>. Look for <strong>"Birthday Greeting"</strong> to customize the subject and message.', 'birthday-widget-for-buddypress' ),
 							array(
 								'a'      => array( 'href' => array() ),
 								'strong' => array(),
@@ -66,13 +66,13 @@ foreach ( $bbd_rendered_keys as $bbd_rendered_key ) :
 					?>
 				</p>
 				<p class="description">
-					<?php esc_html_e( 'Available tokens: {{{recipient.name}}}, {{{birthday.age}}}, {{{site.name}}}', 'buddypress-birthdays' ); ?>
+					<?php esc_html_e( 'Available tokens: {{{recipient.name}}}, {{{birthday.age}}}, {{{site.name}}}', 'birthday-widget-for-buddypress' ); ?>
 				</p>
 			</td>
 		</tr>
 		<tr class="email-dependent">
 			<th scope="row">
-				<label for="email_send_time"><?php esc_html_e( 'Send Time', 'buddypress-birthdays' ); ?></label>
+				<label for="email_send_time"><?php esc_html_e( 'Send Time', 'birthday-widget-for-buddypress' ); ?></label>
 			</th>
 			<td>
 				<input type="time"
@@ -83,7 +83,7 @@ foreach ( $bbd_rendered_keys as $bbd_rendered_key ) :
 					<?php
 					printf(
 						/* translators: %s: Site timezone */
-						esc_html__( 'Time to send birthday emails (site timezone: %s)', 'buddypress-birthdays' ),
+						esc_html__( 'Time to send birthday emails (site timezone: %s)', 'birthday-widget-for-buddypress' ),
 						esc_html( wp_timezone_string() )
 					);
 					?>
@@ -95,12 +95,12 @@ foreach ( $bbd_rendered_keys as $bbd_rendered_key ) :
 
 <div class="bbd-card">
 	<div class="bbd-card__head">
-		<p class="bbd-card__title"><?php esc_html_e( 'Admin Summary', 'buddypress-birthdays' ); ?></p>
-		<p class="bbd-card__desc"><?php esc_html_e( 'Get a daily digest of which members have a birthday today.', 'buddypress-birthdays' ); ?></p>
+		<p class="bbd-card__title"><?php esc_html_e( 'Admin Summary', 'birthday-widget-for-buddypress' ); ?></p>
+		<p class="bbd-card__desc"><?php esc_html_e( 'Get a daily digest of which members have a birthday today.', 'birthday-widget-for-buddypress' ); ?></p>
 	</div>
 	<table class="form-table">
 		<tr>
-			<th scope="row"><?php esc_html_e( 'Daily Summary Email', 'buddypress-birthdays' ); ?></th>
+			<th scope="row"><?php esc_html_e( 'Daily Summary Email', 'birthday-widget-for-buddypress' ); ?></th>
 			<td>
 				<label>
 					<input type="hidden" name="<?php echo esc_attr( $bbd_option ); ?>[admin_email_enabled]" value="0">
@@ -108,13 +108,13 @@ foreach ( $bbd_rendered_keys as $bbd_rendered_key ) :
 							name="<?php echo esc_attr( $bbd_option ); ?>[admin_email_enabled]"
 							value="1"
 							<?php checked( $bbd_admin_on ); ?>>
-					<?php esc_html_e( 'Send a daily summary of birthdays to the admin', 'buddypress-birthdays' ); ?>
+					<?php esc_html_e( 'Send a daily summary of birthdays to the admin', 'birthday-widget-for-buddypress' ); ?>
 				</label>
 			</td>
 		</tr>
 		<tr class="admin-email-dependent">
 			<th scope="row">
-				<label for="bbd_admin_email"><?php esc_html_e( 'Summary Recipient', 'buddypress-birthdays' ); ?></label>
+				<label for="bbd_admin_email"><?php esc_html_e( 'Summary Recipient', 'birthday-widget-for-buddypress' ); ?></label>
 			</th>
 			<td>
 				<input type="email"
@@ -124,7 +124,7 @@ foreach ( $bbd_rendered_keys as $bbd_rendered_key ) :
 						placeholder="<?php echo esc_attr( get_option( 'admin_email' ) ); ?>"
 						class="regular-text">
 				<p class="description">
-					<?php esc_html_e( 'Leave empty to use the site admin email.', 'buddypress-birthdays' ); ?>
+					<?php esc_html_e( 'Leave empty to use the site admin email.', 'birthday-widget-for-buddypress' ); ?>
 				</p>
 			</td>
 		</tr>

@@ -35,7 +35,7 @@ buddypress-birthdays/
 │   └── js/
 │       └── bb-core.js
 └── languages/
-    └── buddypress-birthdays.pot
+    └── birthday-widget-for-buddypress.pot
 ```
 
 ---

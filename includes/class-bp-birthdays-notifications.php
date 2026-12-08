@@ -153,9 +153,9 @@ class BP_Birthdays_Notifications {
 		bp_activity_set_action(
 			'birthdays',                                    // Component.
 			'birthday_celebration',                         // Action type.
-			__( 'Birthday Celebrations', 'buddypress-birthdays' ),  // Action name.
+			__( 'Birthday Celebrations', 'birthday-widget-for-buddypress' ),  // Action name.
 			array( $this, 'format_activity_action' ),       // Format callback.
-			__( 'Birthday Celebrations', 'buddypress-birthdays' ),  // Action label.
+			__( 'Birthday Celebrations', 'birthday-widget-for-buddypress' ),  // Action label.
 			array( 'activity', 'member' )                    // Contexts.
 		);
 	}
@@ -180,7 +180,7 @@ class BP_Birthdays_Notifications {
 
 			$action = sprintf(
 				/* translators: %1$s: User display name with link. */
-				__( '%1$s posted a birthday celebration', 'buddypress-birthdays' ),
+				__( '%1$s posted a birthday celebration', 'birthday-widget-for-buddypress' ),
 				'<a href="' . esc_url( $user_link ) . '">' . esc_html( $user_name ) . '</a>'
 			);
 		}
@@ -196,13 +196,13 @@ class BP_Birthdays_Notifications {
 	 */
 	public function register_email_schema( $schema ) {
 		$schema[ self::EMAIL_TYPE_BIRTHDAY ] = array(
-			'post_title'   => __( '[{{{site.name}}}] Happy Birthday, {{{recipient.name}}}!', 'buddypress-birthdays' ),
+			'post_title'   => __( '[{{{site.name}}}] Happy Birthday, {{{recipient.name}}}!', 'birthday-widget-for-buddypress' ),
 			'post_content' => $this->get_birthday_email_content(),
 			'post_excerpt' => $this->get_birthday_email_plaintext(),
 		);
 
 		$schema[ self::EMAIL_TYPE_ADMIN_SUMMARY ] = array(
-			'post_title'   => __( '[{{{site.name}}}] {{birthdays.count}} Birthday(s) Today', 'buddypress-birthdays' ),
+			'post_title'   => __( '[{{{site.name}}}] {{birthdays.count}} Birthday(s) Today', 'birthday-widget-for-buddypress' ),
 			'post_content' => $this->get_admin_summary_content(),
 			'post_excerpt' => $this->get_admin_summary_plaintext(),
 		);
@@ -218,8 +218,8 @@ class BP_Birthdays_Notifications {
 	 */
 	private function get_email_description( $email_type ) {
 		return self::EMAIL_TYPE_ADMIN_SUMMARY === $email_type
-			? __( 'Site admin receives a daily summary of member birthdays.', 'buddypress-birthdays' )
-			: __( 'A member receives a birthday greeting from the site.', 'buddypress-birthdays' );
+			? __( 'Site admin receives a daily summary of member birthdays.', 'birthday-widget-for-buddypress' )
+			: __( 'A member receives a birthday greeting from the site.', 'birthday-widget-for-buddypress' );
 	}
 
 	/**
@@ -246,18 +246,18 @@ class BP_Birthdays_Notifications {
 	 * @return string
 	 */
 	private function get_birthday_email_content() {
-		$content = '<p>' . '<strong>' . __( 'Happy Birthday!', 'buddypress-birthdays' ) . '</strong>' . '</p>' . "\n\n";
+		$content = '<p>' . '<strong>' . __( 'Happy Birthday!', 'birthday-widget-for-buddypress' ) . '</strong>' . '</p>' . "\n\n";
 
-		$content .= '<p>' . __( 'Wishing you a fantastic birthday filled with joy, laughter, and wonderful moments! The entire {{{site.name}}} community sends you warm birthday wishes on your special day.', 'buddypress-birthdays' ) . '</p>' . "\n\n";
+		$content .= '<p>' . __( 'Wishing you a fantastic birthday filled with joy, laughter, and wonderful moments! The entire {{{site.name}}} community sends you warm birthday wishes on your special day.', 'birthday-widget-for-buddypress' ) . '</p>' . "\n\n";
 
-		$content .= '<p>' . __( 'Cheers to turning <strong>{{{birthday.age}}}</strong>! May this new year of life bring you happiness and success.', 'buddypress-birthdays' ) . '</p>' . "\n\n";
+		$content .= '<p>' . __( 'Cheers to turning <strong>{{{birthday.age}}}</strong>! May this new year of life bring you happiness and success.', 'birthday-widget-for-buddypress' ) . '</p>' . "\n\n";
 
-		$content .= '<p>' . __( 'Visit your profile to see birthday wishes from your friends:', 'buddypress-birthdays' ) . '</p>' . "\n\n";
+		$content .= '<p>' . __( 'Visit your profile to see birthday wishes from your friends:', 'birthday-widget-for-buddypress' ) . '</p>' . "\n\n";
 
-		$content .= '<p><a class="btn" href="{{{recipient.url}}}">' . __( 'View My Profile', 'buddypress-birthdays' ) . '</a></p>' . "\n\n";
+		$content .= '<p><a class="btn" href="{{{recipient.url}}}">' . __( 'View My Profile', 'birthday-widget-for-buddypress' ) . '</a></p>' . "\n\n";
 
-		$content .= '<p>' . __( 'Best wishes,', 'buddypress-birthdays' ) . '<br>' . "\n";
-		$content .= __( 'The {{{site.name}}} Team', 'buddypress-birthdays' ) . '</p>';
+		$content .= '<p>' . __( 'Best wishes,', 'birthday-widget-for-buddypress' ) . '<br>' . "\n";
+		$content .= __( 'The {{{site.name}}} Team', 'birthday-widget-for-buddypress' ) . '</p>';
 
 		return $content;
 	}
@@ -268,16 +268,16 @@ class BP_Birthdays_Notifications {
 	 * @return string
 	 */
 	private function get_birthday_email_plaintext() {
-		$content = __( 'Happy Birthday!', 'buddypress-birthdays' ) . "\n\n";
+		$content = __( 'Happy Birthday!', 'birthday-widget-for-buddypress' ) . "\n\n";
 
-		$content .= __( 'Wishing you a fantastic birthday filled with joy, laughter, and wonderful moments! The entire {{{site.name}}} community sends you warm birthday wishes on your special day.', 'buddypress-birthdays' ) . "\n\n";
+		$content .= __( 'Wishing you a fantastic birthday filled with joy, laughter, and wonderful moments! The entire {{{site.name}}} community sends you warm birthday wishes on your special day.', 'birthday-widget-for-buddypress' ) . "\n\n";
 
-		$content .= __( 'Cheers to turning {{{birthday.age}}}! May this new year of life bring you happiness and success.', 'buddypress-birthdays' ) . "\n\n";
+		$content .= __( 'Cheers to turning {{{birthday.age}}}! May this new year of life bring you happiness and success.', 'birthday-widget-for-buddypress' ) . "\n\n";
 
-		$content .= __( 'Visit your profile: {{{recipient.url}}}', 'buddypress-birthdays' ) . "\n\n";
+		$content .= __( 'Visit your profile: {{{recipient.url}}}', 'birthday-widget-for-buddypress' ) . "\n\n";
 
-		$content .= __( 'Best wishes,', 'buddypress-birthdays' ) . "\n";
-		$content .= __( 'The {{{site.name}}} Team', 'buddypress-birthdays' );
+		$content .= __( 'Best wishes,', 'birthday-widget-for-buddypress' ) . "\n";
+		$content .= __( 'The {{{site.name}}} Team', 'birthday-widget-for-buddypress' );
 
 		return $content;
 	}
@@ -288,16 +288,16 @@ class BP_Birthdays_Notifications {
 	 * @return string
 	 */
 	private function get_admin_summary_content() {
-		$content = '<p>' . __( 'Hi Admin,', 'buddypress-birthdays' ) . '</p>' . "\n\n";
+		$content = '<p>' . __( 'Hi Admin,', 'birthday-widget-for-buddypress' ) . '</p>' . "\n\n";
 
-		$content .= '<p>' . __( 'Here are the members celebrating their birthday today:', 'buddypress-birthdays' ) . '</p>' . "\n\n";
+		$content .= '<p>' . __( 'Here are the members celebrating their birthday today:', 'birthday-widget-for-buddypress' ) . '</p>' . "\n\n";
 
 		$content .= '{{{birthdays.list}}}' . "\n\n";
 
-		$content .= '<p>' . __( 'Consider sending them a personal birthday wish to make their day special!', 'buddypress-birthdays' ) . '</p>' . "\n\n";
+		$content .= '<p>' . __( 'Consider sending them a personal birthday wish to make their day special!', 'birthday-widget-for-buddypress' ) . '</p>' . "\n\n";
 
-		$content .= '<p>' . __( 'Best,', 'buddypress-birthdays' ) . '<br>' . "\n";
-		$content .= __( '{{site.name}} Birthday System', 'buddypress-birthdays' ) . '</p>';
+		$content .= '<p>' . __( 'Best,', 'birthday-widget-for-buddypress' ) . '<br>' . "\n";
+		$content .= __( '{{site.name}} Birthday System', 'birthday-widget-for-buddypress' ) . '</p>';
 
 		return $content;
 	}
@@ -308,16 +308,16 @@ class BP_Birthdays_Notifications {
 	 * @return string
 	 */
 	private function get_admin_summary_plaintext() {
-		$content = __( 'Hi Admin,', 'buddypress-birthdays' ) . "\n\n";
+		$content = __( 'Hi Admin,', 'birthday-widget-for-buddypress' ) . "\n\n";
 
-		$content .= __( 'Here are the members celebrating their birthday today:', 'buddypress-birthdays' ) . "\n\n";
+		$content .= __( 'Here are the members celebrating their birthday today:', 'birthday-widget-for-buddypress' ) . "\n\n";
 
 		$content .= '{{{birthdays.list_plain}}}' . "\n\n";
 
-		$content .= __( 'Consider sending them a personal birthday wish to make their day special!', 'buddypress-birthdays' ) . "\n\n";
+		$content .= __( 'Consider sending them a personal birthday wish to make their day special!', 'birthday-widget-for-buddypress' ) . "\n\n";
 
-		$content .= __( 'Best,', 'buddypress-birthdays' ) . "\n";
-		$content .= __( '{{site.name}} Birthday System', 'buddypress-birthdays' );
+		$content .= __( 'Best,', 'birthday-widget-for-buddypress' ) . "\n";
+		$content .= __( '{{site.name}} Birthday System', 'birthday-widget-for-buddypress' );
 
 		return $content;
 	}
@@ -1126,34 +1126,34 @@ class BP_Birthdays_Notifications {
 
 		$subject = sprintf(
 			/* translators: %s: site name */
-			__( '[%s] Happy Birthday!', 'buddypress-birthdays' ),
+			__( '[%s] Happy Birthday!', 'birthday-widget-for-buddypress' ),
 			get_bloginfo( 'name' )
 		);
 
 		$message = '<p>' . sprintf(
 			/* translators: %s: user name */
-			__( 'Hi %s,', 'buddypress-birthdays' ),
+			__( 'Hi %s,', 'birthday-widget-for-buddypress' ),
 			esc_html( $birthday_data['display_name'] )
 		) . '</p>';
 
-		$message .= '<p><strong>' . __( 'Happy Birthday!', 'buddypress-birthdays' ) . '</strong></p>';
+		$message .= '<p><strong>' . __( 'Happy Birthday!', 'birthday-widget-for-buddypress' ) . '</strong></p>';
 
 		$message .= '<p>' . sprintf(
 			/* translators: %s: site name */
-			__( 'Wishing you a fantastic birthday! The entire %s community sends you warm birthday wishes.', 'buddypress-birthdays' ),
+			__( 'Wishing you a fantastic birthday! The entire %s community sends you warm birthday wishes.', 'birthday-widget-for-buddypress' ),
 			get_bloginfo( 'name' )
 		) . '</p>';
 
 		$message .= '<p>' . sprintf(
 			/* translators: %d: age */
-			__( 'Cheers to turning %d!', 'buddypress-birthdays' ),
+			__( 'Cheers to turning %d!', 'birthday-widget-for-buddypress' ),
 			$birthday_data['age']
 		) . '</p>';
 
-		$message .= '<p>' . __( 'Best wishes,', 'buddypress-birthdays' ) . '<br>';
+		$message .= '<p>' . __( 'Best wishes,', 'birthday-widget-for-buddypress' ) . '<br>';
 		$message .= sprintf(
 			/* translators: %s: site name */
-			__( 'The %s Team', 'buddypress-birthdays' ),
+			__( 'The %s Team', 'birthday-widget-for-buddypress' ),
 			get_bloginfo( 'name' )
 		) . '</p>';
 
@@ -1200,7 +1200,7 @@ class BP_Birthdays_Notifications {
 		// stays one translatable unit.
 		$message = $this->get_setting(
 			'activity_message',
-			__( "Today is {name}'s birthday! Send your wishes!", 'buddypress-birthdays' )
+			__( "Today is {name}'s birthday! Send your wishes!", 'birthday-widget-for-buddypress' )
 		);
 
 		$profile_url = BP_Birthdays_Helpers::get_user_url( $user_id );
@@ -1723,13 +1723,13 @@ class BP_Birthdays_Notifications {
 		}
 
 		$user      = get_userdata( $item_id );
-		$user_name = $user ? $user->display_name : __( 'Someone', 'buddypress-birthdays' );
+		$user_name = $user ? $user->display_name : __( 'Someone', 'birthday-widget-for-buddypress' );
 		$user_link = BP_Birthdays_Helpers::get_user_url( $item_id );
 
 		// Cron/CLI fallback default — see the note in post_birthday_activity().
 		$text = $this->get_setting(
 			'notification_text',
-			__( "It's {name}'s birthday today!", 'buddypress-birthdays' )
+			__( "It's {name}'s birthday today!", 'birthday-widget-for-buddypress' )
 		);
 		$text = str_replace( '{name}', $user_name, $text );
 
@@ -1818,7 +1818,7 @@ class BP_Birthdays_Notifications {
 			$list_html .= '</a>';
 			$list_html .= '<span style="color:#666;"> ' . sprintf(
 				/* translators: %d: Age the person is turning. */
-				__( '(Turning %d)', 'buddypress-birthdays' ),
+				__( '(Turning %d)', 'birthday-widget-for-buddypress' ),
 				$birthday['age']
 			) . '</span>';
 			$list_html .= '</span>';
@@ -1827,7 +1827,7 @@ class BP_Birthdays_Notifications {
 
 			$list_plain .= '• ' . sprintf(
 				/* translators: 1: Member display name, 2: Age the member is turning. */
-				__( '%1$s (Turning %2$d)', 'buddypress-birthdays' ),
+				__( '%1$s (Turning %2$d)', 'birthday-widget-for-buddypress' ),
 				$birthday['display_name'],
 				$birthday['age']
 			) . "\n";
@@ -1857,12 +1857,12 @@ class BP_Birthdays_Notifications {
 		// Fallback to wp_mail.
 		$subject = sprintf(
 			/* translators: %1$d: birthday count, %2$s: site name */
-			__( '[%2$s] %1$d Birthday(s) Today', 'buddypress-birthdays' ),
+			__( '[%2$s] %1$d Birthday(s) Today', 'birthday-widget-for-buddypress' ),
 			count( $birthdays ),
 			get_bloginfo( 'name' )
 		);
 
-		$message  = '<h2>' . __( "Today's Birthdays", 'buddypress-birthdays' ) . '</h2>';
+		$message  = '<h2>' . __( "Today's Birthdays", 'birthday-widget-for-buddypress' ) . '</h2>';
 		$message .= $list_html;
 
 		add_filter( 'wp_mail_content_type', array( $this, 'set_html_content_type' ) );

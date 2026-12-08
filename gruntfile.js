@@ -10,7 +10,7 @@ module.exports = function (grunt) {
         // Check text domain
         checktextdomain: {
             options: {
-                text_domain: ['buddypress-birthdays'],
+                text_domain: ['birthday-widget-for-buddypress'],
                 keywords: [
                     '__:1,2d',
                     '_e:1,2d',
@@ -98,7 +98,7 @@ module.exports = function (grunt) {
                     domainPath: 'languages/',
                     exclude: ['node_modules/*', 'vendor/*', 'dist/*', 'tests/*'],
                     mainFile: 'buddypress-birthdays.php',
-                    potFilename: 'buddypress-birthdays.pot',
+                    potFilename: 'birthday-widget-for-buddypress.pot',
                     potHeaders: {
                         poedit: true,
                         'Last-Translator': 'Varun Dubey',
@@ -115,7 +115,7 @@ module.exports = function (grunt) {
         // Shell commands
         shell: {
             makepot: {
-                command: 'wp i18n make-pot . languages/buddypress-birthdays.pot --exclude=node_modules,dist,tests,vendor'
+                command: 'wp i18n make-pot . languages/birthday-widget-for-buddypress.pot --domain=birthday-widget-for-buddypress --exclude=node_modules,dist,tests,vendor'
             }
         }
     });

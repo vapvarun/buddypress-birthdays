@@ -25,7 +25,7 @@
  * Exit:   0 clean, 1 findings, 2 usage error (no such dir, or no PHP file scanned in a dir: wrong path).
  */
 
-$dirs = array_slice( $argv, 1 );
+$dirs = array_slice( $_SERVER['argv'] ?? array(), 1 );
 if ( ! $dirs ) {
 	$dirs = array( '.' );
 }

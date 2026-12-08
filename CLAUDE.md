@@ -10,7 +10,7 @@ All plugin work follows the **`/wp-plugin-development`** skill (backend architec
 - **Version**: see `BIRTHDAY_WIDGET_VERSION` in `buddypress-birthdays.php`. `master` = last release; one dev branch named by version.
 - **Requires**: WP 6.5+, PHP 8.1+ (portfolio range 8.1-8.5), BuddyPress (`Requires Plugins: buddypress`). License: bare `GPLv3`.
 - **Namespace**: none — global `bb_*` functions + `BP_Birthdays_*` / `Widget_Buddypress_Birthdays` classes
-- **Text domain**: `buddypress-birthdays`
+- **Text domain**: `birthday-widget-for-buddypress` (the WordPress.org slug; renamed in 2.5.3). Action Scheduler group stays `buddypress-birthdays`
 - **Extends**: null (standalone; requires BuddyPress)
 - **Repo**: vapvarun/buddypress-birthdays
 

@@ -57,14 +57,14 @@ class Widget_Buddypress_Birthdays extends WP_Widget {
 	public function __construct() {
 		$widget_ops = array(
 			'classname'   => 'widget_bp_birthdays widget buddypress',
-			'description' => __( 'BuddyPress Birthdays widget to display the birthdays of the member in an elegant way.', 'buddypress-birthdays' ),
+			'description' => __( 'BuddyPress Birthdays widget to display the birthdays of the member in an elegant way.', 'birthday-widget-for-buddypress' ),
 		);
 
 		/* Set up the widget. */
 		parent::__construct(
 			'buddypress_birthdays', // The id_base WordPress derived from the class name; keeps saved widgets.
 			/* translators: %s: BuddyPress, the product name. */
-			sprintf( __( '(%s) Birthdays', 'buddypress-birthdays' ), 'BuddyPress' ),
+			sprintf( __( '(%s) Birthdays', 'birthday-widget-for-buddypress' ), 'BuddyPress' ),
 			$widget_ops
 		);
 	}
@@ -168,7 +168,7 @@ class Widget_Buddypress_Birthdays extends WP_Widget {
 		}
 
 		if ( empty( $birthdays ) ) {
-			echo '<p class="bp-birthday-empty">' . esc_html__( 'No upcoming birthdays.', 'buddypress-birthdays' ) . '</p>';
+			echo '<p class="bp-birthday-empty">' . esc_html__( 'No upcoming birthdays.', 'birthday-widget-for-buddypress' ) . '</p>';
 			echo $args['after_widget']; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 			return;
 		}
@@ -288,13 +288,13 @@ class Widget_Buddypress_Birthdays extends WP_Widget {
 				// Age.
 				if ( isset( $instance['display_age'] ) && 'yes' === $instance['display_age'] ) {
 					/* translators: %d: The age the person is turning */
-					echo '<span class="bp-birthday-age">' . sprintf( esc_html__( 'Turning %d', 'buddypress-birthdays' ), esc_html( $age ) ) . '</span>';
+					echo '<span class="bp-birthday-age">' . sprintf( esc_html__( 'Turning %d', 'birthday-widget-for-buddypress' ), esc_html( $age ) ) . '</span>';
 				}
 
 				// Date.
 				echo '<span class="bp-birthday-date">';
 				if ( $is_today ) {
-					echo '<strong>' . esc_html__( 'Today!', 'buddypress-birthdays' ) . '</strong>';
+					echo '<strong>' . esc_html__( 'Today!', 'birthday-widget-for-buddypress' ) . '</strong>';
 				} else {
 					$date_format = $instance['birthday_date_format'];
 					$date_format = ( ! empty( $date_format ) ) ? $date_format : 'M j';
@@ -342,7 +342,7 @@ class Widget_Buddypress_Birthdays extends WP_Widget {
 				if ( 'yes' === $instance['birthday_send_message'] && bp_is_active( 'messages' ) && is_user_logged_in() ) {
 					echo '<div class="bp-birthday-action">';
 					$message_url = $this->bbirthday_get_send_private_message_to_user_url( $user_id );
-					echo '<a class="bp-send-wishes" href="' . esc_url( $message_url ) . '" data-user-id="' . esc_attr( $user_id ) . '" title="' . esc_attr__( 'Send birthday wishes', 'buddypress-birthdays' ) . '" aria-label="' . esc_attr__( 'Send birthday wishes', 'buddypress-birthdays' ) . '">';
+					echo '<a class="bp-send-wishes" href="' . esc_url( $message_url ) . '" data-user-id="' . esc_attr( $user_id ) . '" title="' . esc_attr__( 'Send birthday wishes', 'birthday-widget-for-buddypress' ) . '" aria-label="' . esc_attr__( 'Send birthday wishes', 'birthday-widget-for-buddypress' ) . '">';
 					echo '<span class="dashicons dashicons-email" aria-hidden="true"></span>';
 					echo '</a>';
 					echo '</div>';
@@ -359,11 +359,11 @@ class Widget_Buddypress_Birthdays extends WP_Widget {
 			$current_url = home_url( add_query_arg( null, null ) );
 			$current_url = remove_query_arg( $page_arg, $current_url );
 
-			echo '<nav class="bp-birthday-pagination" aria-label="' . esc_attr__( 'Birthdays pages', 'buddypress-birthdays' ) . '">';
+			echo '<nav class="bp-birthday-pagination" aria-label="' . esc_attr__( 'Birthdays pages', 'birthday-widget-for-buddypress' ) . '">';
 
 			if ( $current_page > 1 ) {
 				$prev_page = $current_page - 1;
-				echo '<a href="' . esc_url( add_query_arg( $page_arg, $prev_page, $current_url ) ) . '" class="bp-birthday-page-btn" aria-label="' . esc_attr__( 'Previous page', 'buddypress-birthdays' ) . '">‹</a>';
+				echo '<a href="' . esc_url( add_query_arg( $page_arg, $prev_page, $current_url ) ) . '" class="bp-birthday-page-btn" aria-label="' . esc_attr__( 'Previous page', 'birthday-widget-for-buddypress' ) . '">‹</a>';
 			}
 
 			$max_nav = 5;
@@ -383,7 +383,7 @@ class Widget_Buddypress_Birthdays extends WP_Widget {
 
 			if ( $current_page < $total_pages ) {
 				$next_page = $current_page + 1;
-				echo '<a href="' . esc_url( add_query_arg( $page_arg, $next_page, $current_url ) ) . '" class="bp-birthday-page-btn" aria-label="' . esc_attr__( 'Next page', 'buddypress-birthdays' ) . '">›</a>';
+				echo '<a href="' . esc_url( add_query_arg( $page_arg, $next_page, $current_url ) ) . '" class="bp-birthday-page-btn" aria-label="' . esc_attr__( 'Next page', 'birthday-widget-for-buddypress' ) . '">›</a>';
 			}
 
 			echo '</nav>';
@@ -1334,7 +1334,7 @@ class Widget_Buddypress_Birthdays extends WP_Widget {
 		}
 
 		if ( ! isset( $user_info->user_login ) ) {
-			return __( 'N/A', 'buddypress-birthdays' );
+			return __( 'N/A', 'birthday-widget-for-buddypress' );
 		}
 
 		if ( ( ! empty( $user_info->user_firstname ) || ! empty( $user_info->user_lastname ) ) ) {
@@ -1387,7 +1387,7 @@ class Widget_Buddypress_Birthdays extends WP_Widget {
 		$instance = wp_parse_args(
 			(array) $instance,
 			array(
-				'title'                 => __( 'Upcoming Birthdays', 'buddypress-birthdays' ),
+				'title'                 => __( 'Upcoming Birthdays', 'birthday-widget-for-buddypress' ),
 				'display_age'           => 'yes',
 				'birthday_send_message' => 'yes',
 				'birthday_date_format'  => 'F d',
@@ -1432,20 +1432,20 @@ class Widget_Buddypress_Birthdays extends WP_Widget {
 			?>
 			<div class="notice notice-warning inline">
 				<p>
-					<strong><?php esc_html_e( 'Setup Required:', 'buddypress-birthdays' ); ?></strong>
+					<strong><?php esc_html_e( 'Setup Required:', 'birthday-widget-for-buddypress' ); ?></strong>
 				</p>
 				<p>
-					<?php esc_html_e( 'No birthday date field found. Please create a date field in BuddyPress profile fields first:', 'buddypress-birthdays' ); ?>
+					<?php esc_html_e( 'No birthday date field found. Please create a date field in BuddyPress profile fields first:', 'birthday-widget-for-buddypress' ); ?>
 				</p>
 				<ol>
 					<li>
 						<?php
 						/* translators: %s: Link to BuddyPress profile fields admin page. */
-						printf( esc_html__( 'Go to %s', 'buddypress-birthdays' ), '<a href="' . esc_url( $xprofile_url ) . '" target="_blank">' . esc_html__( 'Users → Profile Fields', 'buddypress-birthdays' ) . '</a>' );
+						printf( esc_html__( 'Go to %s', 'birthday-widget-for-buddypress' ), '<a href="' . esc_url( $xprofile_url ) . '" target="_blank">' . esc_html__( 'Users → Profile Fields', 'birthday-widget-for-buddypress' ) . '</a>' );
 						?>
 					</li>
-					<li><?php esc_html_e( 'Add a new field with type "Date Selector" or "Birthdate"', 'buddypress-birthdays' ); ?></li>
-					<li><?php esc_html_e( 'Save and return here to configure the widget', 'buddypress-birthdays' ); ?></li>
+					<li><?php esc_html_e( 'Add a new field with type "Date Selector" or "Birthdate"', 'birthday-widget-for-buddypress' ); ?></li>
+					<li><?php esc_html_e( 'Save and return here to configure the widget', 'birthday-widget-for-buddypress' ); ?></li>
 				</ol>
 			</div>
 			<?php
@@ -1453,57 +1453,57 @@ class Widget_Buddypress_Birthdays extends WP_Widget {
 
 		?>
 		<p>
-			<label for="<?php echo esc_attr( $this->get_field_id( 'title' ) ); ?>"><?php esc_html_e( 'Title:', 'buddypress-birthdays' ); ?></label>
+			<label for="<?php echo esc_attr( $this->get_field_id( 'title' ) ); ?>"><?php esc_html_e( 'Title:', 'birthday-widget-for-buddypress' ); ?></label>
 			<input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'title' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'title' ) ); ?>" type="text" value="<?php echo esc_attr( $instance['title'] ); ?>"/>
 		</p>
 
 		<p>
 			<input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'display_age' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'display_age' ) ); ?>" type="checkbox" value="<?php echo esc_attr( 'yes' ); ?>" <?php checked( 'yes', $instance['display_age'] ); ?>/>
-			<label for="<?php echo esc_attr( $this->get_field_id( 'display_age' ) ); ?>"><?php esc_html_e( 'Show the age of the person', 'buddypress-birthdays' ); ?></label>
+			<label for="<?php echo esc_attr( $this->get_field_id( 'display_age' ) ); ?>"><?php esc_html_e( 'Show the age of the person', 'birthday-widget-for-buddypress' ); ?></label>
 		</p>
 		<p>
 			<input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'birthday_send_message' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'birthday_send_message' ) ); ?>" type="checkbox" value="<?php echo esc_attr( 'yes' ); ?>" <?php checked( 'yes', $instance['birthday_send_message'] ); ?>/>
-			<label for="<?php echo esc_attr( $this->get_field_id( 'birthday_send_message' ) ); ?>"><?php esc_html_e( 'Enable option to wish them', 'buddypress-birthdays' ); ?></label>
+			<label for="<?php echo esc_attr( $this->get_field_id( 'birthday_send_message' ) ); ?>"><?php esc_html_e( 'Enable option to wish them', 'birthday-widget-for-buddypress' ); ?></label>
 		</p>
 		<p>
-			<label for="<?php echo esc_attr( $this->get_field_id( 'birthday_date_format' ) ); ?>"><?php esc_html_e( 'Date Format', 'buddypress-birthdays' ); ?></label>
+			<label for="<?php echo esc_attr( $this->get_field_id( 'birthday_date_format' ) ); ?>"><?php esc_html_e( 'Date Format', 'birthday-widget-for-buddypress' ); ?></label>
 			<input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'birthday_date_format' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'birthday_date_format' ) ); ?>" type="text" value="<?php echo esc_attr( $instance['birthday_date_format'] ); ?>"/>
 		</p>
 		<p>
-			<label for="<?php echo esc_attr( $this->get_field_id( 'birthdays_range_limit' ) ); ?>"><?php esc_html_e( 'Birthday range limit', 'buddypress-birthdays' ); ?></label>
+			<label for="<?php echo esc_attr( $this->get_field_id( 'birthdays_range_limit' ) ); ?>"><?php esc_html_e( 'Birthday range limit', 'birthday-widget-for-buddypress' ); ?></label>
 			<select class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'birthdays_range_limit' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'birthdays_range_limit' ) ); ?>">
-				<option value="no_limit" <?php selected( 'no_limit', $instance['birthdays_range_limit'] ); ?>><?php esc_html_e( 'No Limit', 'buddypress-birthdays' ); ?></option>
-				<option value="weekly" <?php selected( 'weekly', $instance['birthdays_range_limit'] ); ?>><?php esc_html_e( 'Next 7 Days', 'buddypress-birthdays' ); ?></option>
-				<option value="monthly" <?php selected( 'monthly', $instance['birthdays_range_limit'] ); ?>><?php esc_html_e( 'Next 30 Days', 'buddypress-birthdays' ); ?></option>
+				<option value="no_limit" <?php selected( 'no_limit', $instance['birthdays_range_limit'] ); ?>><?php esc_html_e( 'No Limit', 'birthday-widget-for-buddypress' ); ?></option>
+				<option value="weekly" <?php selected( 'weekly', $instance['birthdays_range_limit'] ); ?>><?php esc_html_e( 'Next 7 Days', 'birthday-widget-for-buddypress' ); ?></option>
+				<option value="monthly" <?php selected( 'monthly', $instance['birthdays_range_limit'] ); ?>><?php esc_html_e( 'Next 30 Days', 'birthday-widget-for-buddypress' ); ?></option>
 			</select>
 		</p>
 		<p>
-			<label for="<?php echo esc_attr( $this->get_field_id( 'show_birthdays_of' ) ); ?>"><?php esc_html_e( 'Show Birthdays of', 'buddypress-birthdays' ); ?></label>
+			<label for="<?php echo esc_attr( $this->get_field_id( 'show_birthdays_of' ) ); ?>"><?php esc_html_e( 'Show Birthdays of', 'birthday-widget-for-buddypress' ); ?></label>
 			<select class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'show_birthdays_of' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'show_birthdays_of' ) ); ?>">
 				<?php if ( bp_is_active( 'follow' ) ) : ?>
-					<option value="followers" <?php selected( 'followers', $instance['show_birthdays_of'] ); ?>><?php esc_html_e( 'Followings', 'buddypress-birthdays' ); ?></option>
+					<option value="followers" <?php selected( 'followers', $instance['show_birthdays_of'] ); ?>><?php esc_html_e( 'Followings', 'birthday-widget-for-buddypress' ); ?></option>
 				<?php elseif ( $bb_follow_buttons && function_exists( 'bp_add_follow_button' ) ) : ?>
-					<option value="followers" <?php selected( 'followers', $instance['show_birthdays_of'] ); ?>><?php esc_html_e( 'Followings', 'buddypress-birthdays' ); ?></option>
+					<option value="followers" <?php selected( 'followers', $instance['show_birthdays_of'] ); ?>><?php esc_html_e( 'Followings', 'birthday-widget-for-buddypress' ); ?></option>
 				<?php endif; ?>
 				<?php if ( bp_is_active( 'friends' ) ) : ?>
-					<option value="friends" <?php selected( 'friends', $instance['show_birthdays_of'] ); ?>><?php esc_html_e( 'Friends', 'buddypress-birthdays' ); ?></option>
+					<option value="friends" <?php selected( 'friends', $instance['show_birthdays_of'] ); ?>><?php esc_html_e( 'Friends', 'birthday-widget-for-buddypress' ); ?></option>
 				<?php endif; ?>
-					<option value="all" <?php selected( 'all', $instance['show_birthdays_of'] ); ?>><?php esc_html_e( 'All Members', 'buddypress-birthdays' ); ?></option>
+					<option value="all" <?php selected( 'all', $instance['show_birthdays_of'] ); ?>><?php esc_html_e( 'All Members', 'birthday-widget-for-buddypress' ); ?></option>
 			</select>
 		</p>
 		<p>
-		<label for="<?php echo esc_attr( $this->get_field_id( 'display_name_type' ) ); ?>"><?php esc_html_e( 'Display Name Type', 'buddypress-birthdays' ); ?></label>
+		<label for="<?php echo esc_attr( $this->get_field_id( 'display_name_type' ) ); ?>"><?php esc_html_e( 'Display Name Type', 'birthday-widget-for-buddypress' ); ?></label>
 			<select class='widefat' id="<?php echo esc_attr( $this->get_field_id( 'display_name_type' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'display_name_type' ) ); ?>">
-				<option value="user_name" <?php selected( $instance['display_name_type'], 'user_name' ); ?>><?php esc_html_e( 'User name', 'buddypress-birthdays' ); ?></option>
-				<option value="nick_name" <?php selected( $instance['display_name_type'], 'nick_name' ); ?>><?php esc_html_e( 'Nick name', 'buddypress-birthdays' ); ?></option>
-				<option value="first_name" <?php selected( $instance['display_name_type'], 'first_name' ); ?>><?php esc_html_e( 'First Name', 'buddypress-birthdays' ); ?></option>
+				<option value="user_name" <?php selected( $instance['display_name_type'], 'user_name' ); ?>><?php esc_html_e( 'User name', 'birthday-widget-for-buddypress' ); ?></option>
+				<option value="nick_name" <?php selected( $instance['display_name_type'], 'nick_name' ); ?>><?php esc_html_e( 'Nick name', 'birthday-widget-for-buddypress' ); ?></option>
+				<option value="first_name" <?php selected( $instance['display_name_type'], 'first_name' ); ?>><?php esc_html_e( 'First Name', 'birthday-widget-for-buddypress' ); ?></option>
 			</select>
 		</p>
 		<p>
-			<label for="<?php echo esc_attr( $this->get_field_id( 'birthday_field_name' ) ); ?>"><?php esc_html_e( 'Birthday Field', 'buddypress-birthdays' ); ?></label>
+			<label for="<?php echo esc_attr( $this->get_field_id( 'birthday_field_name' ) ); ?>"><?php esc_html_e( 'Birthday Field', 'birthday-widget-for-buddypress' ); ?></label>
 			<select class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'birthday_field_name' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'birthday_field_name' ) ); ?>">
 				<?php if ( empty( $fields ) ) : ?>
-					<option value=""><?php esc_html_e( '— No date fields available —', 'buddypress-birthdays' ); ?></option>
+					<option value=""><?php esc_html_e( '— No date fields available —', 'birthday-widget-for-buddypress' ); ?></option>
 				<?php else : ?>
 					<?php foreach ( $fields as $key => $field ) : ?>
 						<option value="<?php echo esc_attr( $key ); ?>" <?php selected( $instance['birthday_field_name'], $key ); ?>><?php echo esc_html( $field ); ?></option>
@@ -1512,17 +1512,17 @@ class Widget_Buddypress_Birthdays extends WP_Widget {
 			</select>
 		</p>
 		<p>
-			<label for="<?php echo esc_attr( $this->get_field_id( 'birthdays_to_display' ) ); ?>"><?php esc_html_e( 'Number of birthdays to show', 'buddypress-birthdays' ); ?></label>
+			<label for="<?php echo esc_attr( $this->get_field_id( 'birthdays_to_display' ) ); ?>"><?php esc_html_e( 'Number of birthdays to show', 'birthday-widget-for-buddypress' ); ?></label>
 			<input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'birthdays_to_display' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'birthdays_to_display' ) ); ?>" type="text" value="<?php echo esc_attr( $instance['birthdays_to_display'] ); ?>"/>
 		</p>
 		<p>
-			<label for="<?php echo esc_attr( $this->get_field_id( 'birthdays_per_page' ) ); ?>"><?php esc_html_e( 'Birthdays per page (for pagination)', 'buddypress-birthdays' ); ?></label>
+			<label for="<?php echo esc_attr( $this->get_field_id( 'birthdays_per_page' ) ); ?>"><?php esc_html_e( 'Birthdays per page (for pagination)', 'birthday-widget-for-buddypress' ); ?></label>
 			<input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'birthdays_per_page' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'birthdays_per_page' ) ); ?>" type="number" min="1" value="<?php echo esc_attr( isset( $instance['birthdays_per_page'] ) ? $instance['birthdays_per_page'] : 10 ); ?>"/>
 		</p>
-		<label><?php esc_html_e( 'Select Emoji', 'buddypress-birthdays' ); ?></label>
+		<label><?php esc_html_e( 'Select Emoji', 'birthday-widget-for-buddypress' ); ?></label>
 		<p class="bbirthday_emojis">
 			<input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'emoji' ) ); ?>_none" name="<?php echo esc_attr( $this->get_field_name( 'emoji' ) ); ?>" type="radio" value="none" <?php checked( $instance['emoji'], 'none' ); ?>/>
-			<label for="<?php echo esc_attr( $this->get_field_id( 'emoji' ) ); ?>_none"><?php esc_html_e( 'None', 'buddypress-birthdays' ); ?></label>
+			<label for="<?php echo esc_attr( $this->get_field_id( 'emoji' ) ); ?>_none"><?php esc_html_e( 'None', 'birthday-widget-for-buddypress' ); ?></label>
 			<input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'emoji' ) ); ?>_cake" name="<?php echo esc_attr( $this->get_field_name( 'emoji' ) ); ?>" type="radio" value="cake" <?php checked( $instance['emoji'], 'cake' ); ?>/>
 			<label for="<?php echo esc_attr( $this->get_field_id( 'emoji' ) ); ?>_cake">&#x1F382;</label>
 			<input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'emoji' ) ); ?>_balloon" name="<?php echo esc_attr( $this->get_field_name( 'emoji' ) ); ?>" type="radio" value="balloon" <?php checked( $instance['emoji'], 'balloon' ); ?>/>

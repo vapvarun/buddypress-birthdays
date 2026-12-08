@@ -6,7 +6,7 @@
     "version": "2.5.0",
     "namespace": "(none — global functions + BP_Birthdays_* classes, prefix bb_/BP_Birthdays_)",
     "main_file": "buddypress-birthdays.php",
-    "text_domain": "buddypress-birthdays",
+    "text_domain": "birthday-widget-for-buddypress",
     "extends": null,
     "extension_hook_consumed": null,
     "extension_hook_fired": null

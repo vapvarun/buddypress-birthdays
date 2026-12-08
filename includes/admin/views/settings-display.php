@@ -27,12 +27,12 @@ foreach ( $bbd_rendered_keys as $bbd_rendered_key ) :
 
 <div class="bbd-card">
 	<div class="bbd-card__head">
-		<p class="bbd-card__title"><?php esc_html_e( 'Display Extras', 'buddypress-birthdays' ); ?></p>
-		<p class="bbd-card__desc"><?php esc_html_e( 'Optional flourishes shown in the birthday widget and shortcode output.', 'buddypress-birthdays' ); ?></p>
+		<p class="bbd-card__title"><?php esc_html_e( 'Display Extras', 'birthday-widget-for-buddypress' ); ?></p>
+		<p class="bbd-card__desc"><?php esc_html_e( 'Optional flourishes shown in the birthday widget and shortcode output.', 'birthday-widget-for-buddypress' ); ?></p>
 	</div>
 	<table class="form-table">
 		<tr>
-			<th scope="row"><?php esc_html_e( 'Confetti Animation', 'buddypress-birthdays' ); ?></th>
+			<th scope="row"><?php esc_html_e( 'Confetti Animation', 'birthday-widget-for-buddypress' ); ?></th>
 			<td>
 				<label>
 					<input type="hidden" name="<?php echo esc_attr( $bbd_option ); ?>[confetti_enabled]" value="0">
@@ -40,15 +40,15 @@ foreach ( $bbd_rendered_keys as $bbd_rendered_key ) :
 							name="<?php echo esc_attr( $bbd_option ); ?>[confetti_enabled]"
 							value="1"
 							<?php checked( $bbd_confetti_on ); ?>>
-					<?php esc_html_e( 'Show a confetti animation for today\'s birthdays', 'buddypress-birthdays' ); ?>
+					<?php esc_html_e( 'Show a confetti animation for today\'s birthdays', 'birthday-widget-for-buddypress' ); ?>
 				</label>
 				<p class="description">
-					<?php esc_html_e( 'Adds a celebratory confetti effect when viewing today\'s birthdays.', 'buddypress-birthdays' ); ?>
+					<?php esc_html_e( 'Adds a celebratory confetti effect when viewing today\'s birthdays.', 'birthday-widget-for-buddypress' ); ?>
 				</p>
 			</td>
 		</tr>
 		<tr>
-			<th scope="row"><?php esc_html_e( 'Zodiac Sign', 'buddypress-birthdays' ); ?></th>
+			<th scope="row"><?php esc_html_e( 'Zodiac Sign', 'birthday-widget-for-buddypress' ); ?></th>
 			<td>
 				<label>
 					<input type="hidden" name="<?php echo esc_attr( $bbd_option ); ?>[zodiac_enabled]" value="0">
@@ -56,10 +56,10 @@ foreach ( $bbd_rendered_keys as $bbd_rendered_key ) :
 							name="<?php echo esc_attr( $bbd_option ); ?>[zodiac_enabled]"
 							value="1"
 							<?php checked( $bbd_zodiac_on ); ?>>
-					<?php esc_html_e( 'Display the zodiac sign next to each birthday', 'buddypress-birthdays' ); ?>
+					<?php esc_html_e( 'Display the zodiac sign next to each birthday', 'birthday-widget-for-buddypress' ); ?>
 				</label>
 				<p class="description">
-					<?php esc_html_e( 'Shows the zodiac symbol (e.g. ♈ ♉ ♊) based on the birth date.', 'buddypress-birthdays' ); ?>
+					<?php esc_html_e( 'Shows the zodiac symbol (e.g. ♈ ♉ ♊) based on the birth date.', 'birthday-widget-for-buddypress' ); ?>
 				</p>
 			</td>
 		</tr>

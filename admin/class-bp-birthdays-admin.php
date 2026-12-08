@@ -66,11 +66,11 @@ class BP_Birthdays_Admin {
 			// Activity Feed. {name}/{age}/{profile_url} are placeholders the
 			// site owner can re-order, so the whole sentence is one unit.
 			'activity_enabled'          => false,
-			'activity_message'          => __( "Today is {name}'s birthday! Send your wishes!", 'buddypress-birthdays' ),
+			'activity_message'          => __( "Today is {name}'s birthday! Send your wishes!", 'birthday-widget-for-buddypress' ),
 			// BP Notifications.
 			'notification_enabled'      => false,
 			'notification_friends_only' => false,
-			'notification_text'         => __( "It's {name}'s birthday today!", 'buddypress-birthdays' ),
+			'notification_text'         => __( "It's {name}'s birthday today!", 'birthday-widget-for-buddypress' ),
 			// Display Extras.
 			'confetti_enabled'          => false,
 			'zodiac_enabled'            => false,

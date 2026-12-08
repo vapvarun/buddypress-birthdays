@@ -1,0 +1,988 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Wbcom Designs - Birthday Widget for BuddyPress 2.5.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/birthday-widget-for-buddypress\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-19T08:41:09+00:00\n"
+"PO-Revision-Date: 2026-11-15T11:04:22+00:00\n"
+"Language: de\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: birthday-widget-for-buddypress\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Plugin Name of the plugin
+#: buddypress-birthdays.php
+msgid "Wbcom Designs - Birthday Widget for BuddyPress"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: buddypress-birthdays.php
+msgid "https://wbcomdesigns.com/downloads/buddypress-birthdays/"
+msgstr "https://wbcomdesigns.com/downloads/buddypress-birthdays/"
+
+#. Description of the plugin
+#: buddypress-birthdays.php
+msgid "Display upcoming birthdays with optimized performance and memory usage"
+msgstr "Zeige kommende Geburtstage mit optimierter Leistung und Speichernutzung an"
+
+#. Author of the plugin
+#: buddypress-birthdays.php
+msgid "Wbcom Designs"
+msgstr "Wbcom Designs"
+
+#. Author URI of the plugin
+#: buddypress-birthdays.php
+msgid "https://wbcomdesigns.com/"
+msgstr "https://wbcomdesigns.com/"
+
+#: admin/class-bp-birthdays-admin.php:69
+#: includes/class-bp-birthdays-notifications.php:1203
+msgid "Today is {name}'s birthday! Send your wishes!"
+msgstr "Heute ist {name}s Geburtstag! Schreib einen Glückwunsch!"
+
+#: admin/class-bp-birthdays-admin.php:73
+#: includes/class-bp-birthdays-notifications.php:1732
+msgid "It's {name}'s birthday today!"
+msgstr "Heute ist {name}s Geburtstag!"
+
+#: assets/inc/buddypress-birthdays-widget.php:60
+msgid "BuddyPress Birthdays widget to display the birthdays of the member in an elegant way."
+msgstr "BuddyPress-Geburtstags-Widget, um die Geburtstage der Mitglieder auf elegante Weise anzuzeigen."
+
+#. translators: %s: BuddyPress, the product name.
+#: assets/inc/buddypress-birthdays-widget.php:67
+#, php-format
+msgid "(%s) Birthdays"
+msgstr "(%s) Geburtstage"
+
+#: assets/inc/buddypress-birthdays-widget.php:171
+msgid "No upcoming birthdays."
+msgstr "Keine anstehenden Geburtstage."
+
+#. translators: %d: The age the person is turning
+#: assets/inc/buddypress-birthdays-widget.php:291
+#, php-format
+msgid "Turning %d"
+msgstr "Wird %d"
+
+#: assets/inc/buddypress-birthdays-widget.php:297
+msgid "Today!"
+msgstr "Heute!"
+
+#: assets/inc/buddypress-birthdays-widget.php:345
+msgid "Send birthday wishes"
+msgstr "Geburtstagsgrüße senden"
+
+#: assets/inc/buddypress-birthdays-widget.php:362
+msgid "Birthdays pages"
+msgstr "Seiten mit Geburtstagen"
+
+#: assets/inc/buddypress-birthdays-widget.php:366
+msgid "Previous page"
+msgstr "Vorherige Seite"
+
+#: assets/inc/buddypress-birthdays-widget.php:386
+msgid "Next page"
+msgstr "Nächste Seite"
+
+#: assets/inc/buddypress-birthdays-widget.php:1337
+msgid "N/A"
+msgstr "K.A."
+
+#: assets/inc/buddypress-birthdays-widget.php:1390
+#: core-init.php:101
+msgid "Upcoming Birthdays"
+msgstr "Kommende Geburtstage"
+
+#: assets/inc/buddypress-birthdays-widget.php:1435
+msgid "Setup Required:"
+msgstr "Einrichtung erforderlich:"
+
+#: assets/inc/buddypress-birthdays-widget.php:1438
+msgid "No birthday date field found. Please create a date field in BuddyPress profile fields first:"
+msgstr "Kein Geburtstagsdatum-Feld gefunden. Bitte erstelle zuerst ein Datumsfeld in den BuddyPress-Profilfeldern:"
+
+#. translators: %s: Link to BuddyPress profile fields admin page.
+#: assets/inc/buddypress-birthdays-widget.php:1444
+#, php-format
+msgid "Go to %s"
+msgstr "Gehe zu %s"
+
+#. translators: %s: Link to BuddyPress profile fields admin page.
+#: assets/inc/buddypress-birthdays-widget.php:1444
+msgid "Users → Profile Fields"
+msgstr "Benutzer → Profilfelder"
+
+#: assets/inc/buddypress-birthdays-widget.php:1447
+msgid "Add a new field with type \"Date Selector\" or \"Birthdate\""
+msgstr "Füge ein neues Feld vom Typ \"Datumsauswahl\" oder \"Geburtstag\" hinzu"
+
+#: assets/inc/buddypress-birthdays-widget.php:1448
+msgid "Save and return here to configure the widget"
+msgstr "Speichern und hier zurückkehren, um das Widget zu konfigurieren"
+
+#: assets/inc/buddypress-birthdays-widget.php:1456
+msgid "Title:"
+msgstr "Titel:"
+
+#: assets/inc/buddypress-birthdays-widget.php:1462
+msgid "Show the age of the person"
+msgstr "Zeige das Alter der Person an"
+
+#: assets/inc/buddypress-birthdays-widget.php:1466
+msgid "Enable option to wish them"
+msgstr "Aktiviere die Option, ihnen Glückwünsche zu senden"
+
+#: assets/inc/buddypress-birthdays-widget.php:1469
+msgid "Date Format"
+msgstr "Datumsformat"
+
+#: assets/inc/buddypress-birthdays-widget.php:1473
+msgid "Birthday range limit"
+msgstr "Geburtstagsbereichs-Limit"
+
+#: assets/inc/buddypress-birthdays-widget.php:1475
+msgid "No Limit"
+msgstr "Keine Begrenzung"
+
+#: assets/inc/buddypress-birthdays-widget.php:1476
+msgid "Next 7 Days"
+msgstr "Nächste 7 Tage"
+
+#: assets/inc/buddypress-birthdays-widget.php:1477
+msgid "Next 30 Days"
+msgstr "Nächste 30 Tage"
+
+#: assets/inc/buddypress-birthdays-widget.php:1481
+msgid "Show Birthdays of"
+msgstr "Zeige Geburtstage von"
+
+#: assets/inc/buddypress-birthdays-widget.php:1484
+#: assets/inc/buddypress-birthdays-widget.php:1486
+msgid "Followings"
+msgstr "Abos"
+
+#: assets/inc/buddypress-birthdays-widget.php:1489
+msgid "Friends"
+msgstr "Freunde"
+
+#: assets/inc/buddypress-birthdays-widget.php:1491
+msgid "All Members"
+msgstr "Alle Mitglieder"
+
+#: assets/inc/buddypress-birthdays-widget.php:1495
+msgid "Display Name Type"
+msgstr "Anzeigenamenstyp"
+
+#: assets/inc/buddypress-birthdays-widget.php:1497
+msgid "User name"
+msgstr "Benutzername"
+
+#: assets/inc/buddypress-birthdays-widget.php:1498
+msgid "Nick name"
+msgstr "Spitzname"
+
+#: assets/inc/buddypress-birthdays-widget.php:1499
+msgid "First Name"
+msgstr "Vorname"
+
+#: assets/inc/buddypress-birthdays-widget.php:1503
+#: includes/admin/views/overview.php:87
+#: includes/admin/views/settings-general.php:24
+msgid "Birthday Field"
+msgstr "Geburtstagfeld"
+
+#: assets/inc/buddypress-birthdays-widget.php:1506
+msgid "— No date fields available —"
+msgstr "— Keine Datumsfelder verfügbar —"
+
+#: assets/inc/buddypress-birthdays-widget.php:1515
+msgid "Number of birthdays to show"
+msgstr "Anzahl der anzuzeigenden Geburtstage"
+
+#: assets/inc/buddypress-birthdays-widget.php:1519
+msgid "Birthdays per page (for pagination)"
+msgstr "Geburtstage pro Seite (für Pagination)"
+
+#: assets/inc/buddypress-birthdays-widget.php:1522
+msgid "Select Emoji"
+msgstr "Emoji auswählen"
+
+#: assets/inc/buddypress-birthdays-widget.php:1525
+msgid "None"
+msgstr "Keine"
+
+#. translators: %s: BuddyPress component settings link.
+#: buddypress-birthdays.php:79
+#, php-format
+msgid "The Birthday Widget needs the BuddyPress Extended Profiles component, which is off. Turn it on under %s to use the birthday widget, shortcode and notifications."
+msgstr "Das Geburtstags-Widget benötigt die BuddyPress-Komponente „Erweiterte Profile“, die ausgeschaltet ist. Aktiviere sie unter %s, um Widget, Shortcode und Benachrichtigungen zu nutzen."
+
+#. translators: %s: BuddyPress component settings link.
+#: buddypress-birthdays.php:79
+msgid "Settings > BuddyPress"
+msgstr "Einstellungen > BuddyPress"
+
+#. translators: %1$s: Wbcom Designs - Birthday Widget for BuddyPress, %2$s: BuddyPress
+#: buddypress-birthdays.php:204
+#, php-format
+msgid "%1$s is ineffective as it requires %2$s to be installed and active."
+msgstr "%1$s ist ineffektiv, da %2$s installiert und aktiv sein muss."
+
+#: core-init.php:121
+msgid "Birthday widget not available."
+msgstr "Geburtstags-Widget nicht verfügbar."
+
+#: core-init.php:203
+msgid "Birthday Widget debug"
+msgstr "Debug-Info zum Geburtstags-Widget"
+
+#: core-init.php:348
+msgid "Hide my birthday everywhere on this site (widgets, activity, notifications and emails)."
+msgstr "Verberge meinen Geburtstag überall auf dieser Website (Widgets, Aktivität, Benachrichtigungen und E-Mails)."
+
+#: includes/admin/class-bp-birthdays-admin-panel.php:52
+msgid "Overview"
+msgstr "Übersicht"
+
+#: includes/admin/class-bp-birthdays-admin-panel.php:57
+msgid "General"
+msgstr "Allgemein"
+
+#: includes/admin/class-bp-birthdays-admin-panel.php:62
+#: includes/admin/views/overview.php:216
+msgid "Email Notifications"
+msgstr "E-Mail-Benachrichtigungen"
+
+#: includes/admin/class-bp-birthdays-admin-panel.php:67
+msgid "Activity Feed"
+msgstr "Aktivitäts-Feed"
+
+#: includes/admin/class-bp-birthdays-admin-panel.php:72
+#: includes/admin/views/overview.php:220
+msgid "Notifications"
+msgstr "Benachrichtigungen"
+
+#: includes/admin/class-bp-birthdays-admin-panel.php:77
+msgid "Display"
+msgstr "Anzeige"
+
+#: includes/admin/class-bp-birthdays-admin-panel.php:91
+msgid "Discover"
+msgstr "Entdecken"
+
+#: includes/admin/class-bp-birthdays-admin-panel.php:145
+#: includes/admin/class-bp-birthdays-admin-panel.php:146
+#: includes/admin/views/hub.php:65
+msgid "WB Plugins"
+msgstr "WB Plugins"
+
+#: includes/admin/class-bp-birthdays-admin-panel.php:158
+#: includes/admin/views/layout.php:82
+msgid "Birthdays"
+msgstr "Geburtstage"
+
+#: includes/admin/class-bp-birthdays-admin-panel.php:267
+msgid "Settings saved."
+msgstr "Einstellungen gespeichert."
+
+#: includes/admin/class-bp-birthdays-admin-panel.php:268
+msgid "Could not save. Please try again."
+msgstr "Konnte nicht gespeichert werden. Bitte versuche es erneut."
+
+#: includes/admin/class-bp-birthdays-admin-panel.php:269
+msgid "Are you sure? This cannot be undone."
+msgstr "Bist du sicher? Dies kann nicht rückgängig gemacht werden."
+
+#: includes/admin/class-bp-birthdays-admin-panel.php:270
+msgid "Continue"
+msgstr "Weiter"
+
+#: includes/admin/class-bp-birthdays-admin-panel.php:271
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#: includes/admin/views/discover.php:27
+msgid "A free, fast community theme for BuddyPress, BuddyBoss and PeepSo with a modern layout and dark mode."
+msgstr "Ein kostenloses, schnelles Community-Theme für BuddyPress, BuddyBoss und PeepSo mit modernem Layout und Dark Mode."
+
+#: includes/admin/views/discover.php:33
+msgid "A full social network for WordPress with feeds, profiles, and messaging."
+msgstr "Ein vollständiges soziales Netzwerk für WordPress mit Feeds, Profilen und Messaging."
+
+#: includes/admin/views/discover.php:39
+msgid "Forums, Q&A, and idea spaces that scale and moderate themselves."
+msgstr "Foren, Fragen und Antworten sowie Ideenräume, die sich selbst skalieren und moderieren."
+
+#: includes/admin/views/discover.php:45
+msgid "Photo and video sharing with albums, reactions, and private chat."
+msgstr "Foto- und Videoteilung mit Alben, Reaktionen und privatem Chat."
+
+#: includes/admin/views/discover.php:52
+msgid "Run community events with RSVPs, calendars, and front-end submissions."
+msgstr "Verwalte Community-Events mit Zusagen, Kalendern und Frontend-Eingaben."
+
+#: includes/admin/views/discover.php:59
+msgid "Reward members with points, badges, and leaderboards to keep engagement high."
+msgstr "Belohne Mitglieder mit Punkten, Abzeichen und Ranglisten, um das Engagement hoch zu halten."
+
+#: includes/admin/views/discover.php:65
+msgid "Searchable directories with reviews, maps, and member submissions."
+msgstr "Durchsuchbare Verzeichnisse mit Bewertungen, Karten und Mitgliederbeiträgen."
+
+#: includes/admin/views/discover.php:72
+msgid "Add a job board with front-end listings, applications, and employer profiles."
+msgstr "Füge ein Job-Board mit Frontend-Listings, Bewerbungen und Arbeitgeberprofilen hinzu."
+
+#: includes/admin/views/discover.php:78
+msgid "A free LMS to sell courses, run quizzes, and award certificates."
+msgstr "Ein kostenloses LMS zum Verkauf von Kursen, zur Durchführung von Quiz und zur Vergabe von Zertifikaten."
+
+#: includes/admin/views/discover.php:85
+msgid "A free service marketplace with vendor dashboards, an 11-status order flow, and Stripe or PayPal built in."
+msgstr "Ein kostenloser Service-Marketplace mit Vendor-Dashboards, einem 11-Status-Bestellablauf und integriertem Stripe oder PayPal."
+
+#. translators: %s: Wbcom Designs, the company name.
+#: includes/admin/views/discover.php:93
+#, php-format
+msgid "More Free Tools from %s"
+msgstr "Weitere kostenlose Tools von %s"
+
+#. translators: %s: Wbcom Designs, the company name.
+#: includes/admin/views/discover.php:94
+msgid "Birthday reminders keep members coming back. These free Wbcom Designs plugins give your community more reasons to stay: the theme and network itself, forums, media, events, gamification, directories, jobs, courses, and services."
+msgstr "Geburtstagserin­nerungen bringen Mitglieder immer wieder zurück. Diese kostenlosen Wbcom Designs-Plugins geben deiner Community noch mehr Gründe zu bleiben: das Theme und das Netzwerk selbst, Foren, Medien, Events, Gamification, Verzeichnisse, Jobs, Kurse und Services."
+
+#: includes/admin/views/discover.php:106
+msgid "Get it free"
+msgstr "Kostenlos bekommen"
+
+#. translators: %s: product name.
+#: includes/admin/views/discover.php:111
+#, php-format
+msgid "%s (opens in a new tab)"
+msgstr "%s (öffnet sich in einem neuen Tab)"
+
+#. translators: %d: active Wbcom plugin count
+#: includes/admin/views/hub.php:71
+#, php-format
+msgid "%d Wbcom plugin active on this site."
+msgid_plural "%d Wbcom plugins active on this site."
+msgstr[0] "%d Wbcom-Plugin aktiv auf dieser Website."
+msgstr[1] "%d Wbcom-Plugins aktiv auf dieser Website."
+
+#: includes/admin/views/hub.php:91
+msgid "No Wbcom plugins attached to this hub yet"
+msgstr "Noch keine Wbcom-Plugins an diesem Hub angehängt"
+
+#: includes/admin/views/hub.php:93
+msgid "Activate one or more Wbcom plugins and they will appear here automatically."
+msgstr "Aktiviere ein oder mehrere Wbcom-Plugins und sie erscheinen hier automatisch."
+
+#: includes/admin/views/hub.php:108
+msgid "Open settings"
+msgstr "Öffne Einstellungen"
+
+#: includes/admin/views/hub.php:118
+msgid "About WB Plugins"
+msgstr "Über WB-Plugins"
+
+#: includes/admin/views/hub.php:122
+msgid "This hub is the single entry point for every Wbcom Designs plugin installed on your site. Each plugin lives on its own page under this menu and keeps its own settings, licence, and data."
+msgstr "Dieser Hub ist der einzige Einstiegspunkt für jedes auf deiner Website installierte Wbcom Designs-Plugin. Jedes Plugin hat seine eigene Seite unter diesem Menü und behält seine eigenen Einstellungen, Lizenzen und Daten."
+
+#: includes/admin/views/hub.php:126
+msgid "Visit wbcomdesigns.com for more plugins and themes →"
+msgstr "Besuche wbcomdesigns.com für weitere Plugins und Themes →"
+
+#: includes/admin/views/layout.php:31
+msgid "Show upcoming member birthdays in a widget or shortcode, with optional birthday emails, activity posts, and notifications."
+msgstr "Zeige kommende Mitgliedergeburtstage in einem Widget oder Shortcode mit optionalen Geburtstags-E-Mails, Aktivitätsbeiträgen und Benachrichtigungen."
+
+#. translators: %d: number of birthdays
+#: includes/admin/views/layout.php:51
+#, php-format
+msgid "The notifications for %d birthday have not finished sending. They resume on the next scheduled run; check that WP-Cron or Action Scheduler is running."
+msgid_plural "The notifications for %d birthdays have not finished sending. They resume on the next scheduled run; check that WP-Cron or Action Scheduler is running."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/views/layout.php:83
+msgid "Plugin"
+msgstr "Plugin"
+
+#: includes/admin/views/layout.php:86
+msgid "Birthdays navigation"
+msgstr "Geburtstags-Navigation"
+
+#: includes/admin/views/layout.php:90
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: includes/admin/views/layout.php:91
+msgid "More Tools"
+msgstr "Weitere Tools"
+
+#: includes/admin/views/layout.php:112
+msgid "Resources"
+msgstr "Ressourcen"
+
+#: includes/admin/views/layout.php:115
+msgid "Documentation"
+msgstr "Dokumentation"
+
+#: includes/admin/views/layout.php:117
+msgid "(opens in a new tab)"
+msgstr "(öffnet sich in einem neuen Tab)"
+
+#: includes/admin/views/layout.php:134
+msgid "Save Settings"
+msgstr "Einstellungen speichern"
+
+#: includes/admin/views/overview.php:65
+msgid "This site has no date field for birthdays yet. Add a Date Selector field under Users > Profile Fields, then pick it here so emails, activity posts, and notifications know where to read from."
+msgstr "Diese Website hat noch kein Datumsfeld für Geburtstage. Füge unter Benutzer > Profilfelder ein Feld vom Typ Datumsauswahl hinzu und wähle es hier aus, damit E-Mails, Aktivitätsbeiträge und Benachrichtigungen wissen, woher das Datum kommt."
+
+#: includes/admin/views/overview.php:66
+msgid "Set it now"
+msgstr "Stelle es jetzt ein"
+
+#. translators: %s: xProfile field name, e.g. "Birthday".
+#: includes/admin/views/overview.php:76
+#, php-format
+msgid "Using %s, the first date field on this site. Birthdays already work; pick a different field only if this is the wrong one."
+msgstr "Verwendet wird %s, das erste Datumsfeld dieser Website. Geburtstage funktionieren bereits; wähle nur dann ein anderes Feld, wenn dieses das falsche ist."
+
+#: includes/admin/views/overview.php:80
+msgid "Pick a field"
+msgstr "Feld auswählen"
+
+#: includes/admin/views/overview.php:93
+msgid "Not set"
+msgstr "Nicht festgelegt"
+
+#: includes/admin/views/overview.php:97
+msgid "xProfile field used for birthdays"
+msgstr "xProfile-Feld für Geburtstage"
+
+#: includes/admin/views/overview.php:100
+msgid "Available Date Fields"
+msgstr "Verfügbare Datumsfelder"
+
+#: includes/admin/views/overview.php:102
+msgid "Datebox / birthdate xProfile fields"
+msgstr "Datebox- / Geburtstags-xProfile-Felder"
+
+#: includes/admin/views/overview.php:105
+msgid "Channels On"
+msgstr "Kanäle aktiviert"
+
+#: includes/admin/views/overview.php:107
+msgid "Email, activity, notifications"
+msgstr "E-Mail, Aktivität, Benachrichtigungen"
+
+#: includes/admin/views/overview.php:110
+#: includes/admin/views/settings-general.php:53
+msgid "Cache Duration"
+msgstr "Cache-Dauer"
+
+#. translators: %s: number of minutes
+#: includes/admin/views/overview.php:116
+#, php-format
+msgid "%s min"
+msgid_plural "%s min"
+msgstr[0] "%s Min."
+msgstr[1] "%s Min."
+
+#: includes/admin/views/overview.php:122
+msgid "How long birthday data is cached"
+msgstr "Wie lange Geburtstagsdata gecacht wird"
+
+#: includes/admin/views/overview.php:128
+msgid "Current Configuration"
+msgstr "Aktuelle Konfiguration"
+
+#: includes/admin/views/overview.php:129
+msgid "What happens right now on member birthdays."
+msgstr "Was gerade bei Mitgliedergeburtstagen passiert."
+
+#: includes/admin/views/overview.php:133
+msgid "Birthday emails"
+msgstr "Geburtstags-E-Mails"
+
+#: includes/admin/views/overview.php:136
+msgid "On: members get a greeting email on their birthday"
+msgstr "An: Mitglieder erhalten an ihrem Geburtstag eine Grußmail"
+
+#: includes/admin/views/overview.php:138
+#: includes/admin/views/overview.php:149
+#: includes/admin/views/overview.php:162
+#: includes/admin/views/overview.php:175
+#: includes/admin/views/overview.php:196
+msgid "Off"
+msgstr "Aus"
+
+#: includes/admin/views/overview.php:139
+#: includes/admin/views/overview.php:150
+#: includes/admin/views/overview.php:163
+#: includes/admin/views/overview.php:176
+msgid "Turn on"
+msgstr "Einschalten"
+
+#: includes/admin/views/overview.php:144
+msgid "Admin summary email"
+msgstr "Admin-Zusammenfassungs-E-Mail"
+
+#: includes/admin/views/overview.php:147
+msgid "On: a daily summary of birthdays is emailed to the admin"
+msgstr "An: Eine tägliche Zusammenfassung der Geburtstage wird an den Admin gesendet"
+
+#: includes/admin/views/overview.php:155
+msgid "Activity feed posts"
+msgstr "Aktivitäts-Feed-Beiträge"
+
+#: includes/admin/views/overview.php:158
+msgid "On: a post is added to the activity feed on each birthday"
+msgstr "An: Ein Beitrag wird bei jedem Geburtstag zum Aktivitäts-Feed hinzugefügt"
+
+#: includes/admin/views/overview.php:160
+msgid "Off: the BuddyPress Activity component is inactive"
+msgstr "Aus: Die BuddyPress-Komponente Aktivität ist inaktiv"
+
+#: includes/admin/views/overview.php:168
+msgid "BuddyPress notifications"
+msgstr "BuddyPress-Benachrichtigungen"
+
+#: includes/admin/views/overview.php:171
+msgid "On: members are notified about birthdays"
+msgstr "An: Mitglieder werden über Geburtstage benachrichtigt"
+
+#: includes/admin/views/overview.php:173
+msgid "Off: the BuddyPress Notifications component is inactive"
+msgstr "Aus: Die BuddyPress-Komponente Benachrichtigungen ist inaktiv"
+
+#: includes/admin/views/overview.php:181
+msgid "Display extras"
+msgstr "Extras anzeigen"
+
+#: includes/admin/views/overview.php:187
+msgid "Confetti animation and zodiac signs are on"
+msgstr "Konfetti-Animation und Sternzeichen sind aktiviert"
+
+#: includes/admin/views/overview.php:189
+msgid "Confetti animation is on"
+msgstr "Konfetti-Animation ist aktiviert"
+
+#: includes/admin/views/overview.php:191
+msgid "Zodiac signs are on"
+msgstr "Sternzeichen sind aktiviert"
+
+#: includes/admin/views/overview.php:197
+msgid "Configure"
+msgstr "Konfigurieren"
+
+#: includes/admin/views/overview.php:206
+msgid "Quick Actions"
+msgstr "Schnellaktionen"
+
+#: includes/admin/views/overview.php:212
+msgid "General Settings"
+msgstr "Allgemeine Einstellungen"
+
+#: includes/admin/views/settings-activity.php:32
+msgid "The BuddyPress Activity component is not active. Enable it in BuddyPress → Settings → Components to use this feature."
+msgstr "Die BuddyPress-Aktivitätskomponente ist nicht aktiv. Aktiviere sie in BuddyPress → Einstellungen → Komponenten, um diese Funktion zu nutzen."
+
+#: includes/admin/views/settings-activity.php:38
+msgid "Activity Feed Posts"
+msgstr "Aktivitäts-Feed-Beiträge"
+
+#: includes/admin/views/settings-activity.php:39
+msgid "Automatically add a post to the site activity feed when a member has a birthday, so the whole community can wish them."
+msgstr "Füge automatisch einen Beitrag zum Website-Aktivitäts-Feed hinzu, wenn ein Mitglied Geburtstag hat, damit die ganze Community ihnen gratulieren kann."
+
+#: includes/admin/views/settings-activity.php:43
+msgid "Enable Activity Posts"
+msgstr "Aktivitäts-Beiträge aktivieren"
+
+#: includes/admin/views/settings-activity.php:52
+msgid "Post to the activity feed on member birthdays"
+msgstr "Poste zum Aktivitäts-Feed bei Mitgliedergeburtstagen"
+
+#: includes/admin/views/settings-activity.php:58
+msgid "Activity Message"
+msgstr "Aktivitätsnachricht"
+
+#: includes/admin/views/settings-activity.php:67
+msgid "Available placeholders: {name}, {age}, {profile_url}"
+msgstr "Verfügbare Platzhalter: {name}, {age}, {profile_url}"
+
+#: includes/admin/views/settings-display.php:30
+msgid "Display Extras"
+msgstr "Extras anzeigen"
+
+#: includes/admin/views/settings-display.php:31
+msgid "Optional flourishes shown in the birthday widget and shortcode output."
+msgstr "Optionale Verzierungen, die im Geburtstags-Widget und in der Shortcode-Ausgabe angezeigt werden."
+
+#: includes/admin/views/settings-display.php:35
+msgid "Confetti Animation"
+msgstr "Konfetti-Animation"
+
+#: includes/admin/views/settings-display.php:43
+msgid "Show a confetti animation for today's birthdays"
+msgstr "Zeige eine Konfetti-Animation für die heutigen Geburtstage"
+
+#: includes/admin/views/settings-display.php:46
+msgid "Adds a celebratory confetti effect when viewing today's birthdays."
+msgstr "Fügt einen festlichen Konfetti-Effekt beim Anzeigen der heutigen Geburtstage hinzu."
+
+#: includes/admin/views/settings-display.php:51
+msgid "Zodiac Sign"
+msgstr "Sternzeichen"
+
+#: includes/admin/views/settings-display.php:59
+msgid "Display the zodiac sign next to each birthday"
+msgstr "Zeige das Sternzeichen neben jedem Geburtstag an"
+
+#: includes/admin/views/settings-display.php:62
+msgid "Shows the zodiac symbol (e.g. ♈ ♉ ♊) based on the birth date."
+msgstr "Zeigt das Sternzeichen-Symbol (z.B. ♈ ♉ ♊) basierend auf dem Geburtsdatum."
+
+#: includes/admin/views/settings-email.php:33
+msgid "Birthday Greeting Emails"
+msgstr "Geburtstags-Grußmails"
+
+#: includes/admin/views/settings-email.php:34
+msgid "Send members an automatic greeting on their birthday. The subject and message are managed in BuddyPress Emails."
+msgstr "Sende Mitgliedern an ihrem Geburtstag eine automatische Grußmail. Der Betreff und die Nachricht werden in BuddyPress-E-Mails verwaltet."
+
+#: includes/admin/views/settings-email.php:38
+msgid "Enable Birthday Emails"
+msgstr "Geburtstags-E-Mails aktivieren"
+
+#: includes/admin/views/settings-email.php:46
+msgid "Send automatic birthday greeting emails to members"
+msgstr "Sende automatische Geburtstags-Grußmails an Mitglieder"
+
+#: includes/admin/views/settings-email.php:51
+msgid "Customize Email Content"
+msgstr "E-Mail-Inhalt anpassen"
+
+#. translators: %s: URL to BuddyPress Emails admin page.
+#: includes/admin/views/settings-email.php:58
+#, php-format
+msgid "Birthday email content is managed in <a href=\"%s\">BuddyPress Emails</a>. Look for <strong>\"Birthday Greeting\"</strong> to customize the subject and message."
+msgstr "Geburtstags-E-Mail-Inhalte werden in <a href=\"%s\">BuddyPress-E-Mails</a> verwaltet. Suche nach <strong>\"Birthday Greeting\"</strong>, um den Betreff und die Nachricht anzupassen."
+
+#: includes/admin/views/settings-email.php:69
+msgid "Available tokens: {{{recipient.name}}}, {{{birthday.age}}}, {{{site.name}}}"
+msgstr "Verfügbare Token: {{{recipient.name}}}, {{{birthday.age}}}, {{{site.name}}}"
+
+#: includes/admin/views/settings-email.php:75
+msgid "Send Time"
+msgstr "Versendzeit"
+
+#. translators: %s: Site timezone
+#: includes/admin/views/settings-email.php:86
+#, php-format
+msgid "Time to send birthday emails (site timezone: %s)"
+msgstr "Zeit zum Versenden von Geburtstags-E-Mails (Website-Zeitzone: %s)"
+
+#: includes/admin/views/settings-email.php:98
+msgid "Admin Summary"
+msgstr "Admin-Zusammenfassung"
+
+#: includes/admin/views/settings-email.php:99
+msgid "Get a daily digest of which members have a birthday today."
+msgstr "Erhalte eine tägliche Zusammenfassung, welche Mitglieder heute Geburtstag haben."
+
+#: includes/admin/views/settings-email.php:103
+msgid "Daily Summary Email"
+msgstr "Tägliche Zusammenfassungs-E-Mail"
+
+#: includes/admin/views/settings-email.php:111
+msgid "Send a daily summary of birthdays to the admin"
+msgstr "Sende eine tägliche Zusammenfassung der Geburtstage an den Admin"
+
+#: includes/admin/views/settings-email.php:117
+msgid "Summary Recipient"
+msgstr "Zusammenfassungs-Empfänger"
+
+#: includes/admin/views/settings-email.php:127
+msgid "Leave empty to use the site admin email."
+msgstr "Leer lassen, um die Website-Admin-E-Mail zu verwenden."
+
+#: includes/admin/views/settings-general.php:25
+msgid "Tell the plugin which member profile field holds the birthday date. Everything else — emails, activity posts, notifications, the widget — reads from this field."
+msgstr "Sag dem Plugin, welches Mitglieder-Profilfeld das Geburtsdatum enthält. Alles andere – E-Mails, Aktivitätsbeiträge, Benachrichtigungen, das Widget – liest aus diesem Feld."
+
+#: includes/admin/views/settings-general.php:30
+msgid "Default Birthday Field"
+msgstr "Standard-Geburtstagfeld"
+
+#: includes/admin/views/settings-general.php:34
+msgid "— Select Field —"
+msgstr "— Feld auswählen —"
+
+#: includes/admin/views/settings-general.php:42
+msgid "Select the default xProfile field for birthdays. Widgets can override this."
+msgstr "Wähle das Standard-xProfile-Feld für Geburtstage aus. Widgets können dies überschreiben."
+
+#: includes/admin/views/settings-general.php:46
+msgid "No datebox or birthdate xProfile fields were found. Create one under Users → Profile Fields first."
+msgstr "Es wurden keine Datebox- oder Geburtstags-xProfile-Felder gefunden. Erstelle zuerst eines unter Benutzer → Profilfelder."
+
+#: includes/admin/views/settings-general.php:62
+msgid "minutes"
+msgstr "Minuten"
+
+#: includes/admin/views/settings-general.php:64
+msgid "How long to cache birthday data. Lower values mean fresher data but more database queries."
+msgstr "Wie lange Geburtstagsdata gecacht werden. Niedrigere Werte bedeuten aktuellere Daten, aber mehr Datenbankabfragen."
+
+#: includes/admin/views/settings-notifications.php:36
+msgid "The BuddyPress Notifications component is not active. Enable it in BuddyPress → Settings → Components to use this feature."
+msgstr "Die BuddyPress-Benachrichtigungskomponente ist nicht aktiv. Aktiviere sie in BuddyPress → Einstellungen → Komponenten, um diese Funktion zu nutzen."
+
+#: includes/admin/views/settings-notifications.php:43
+msgid "Notify Friends Only is on, but the BuddyPress Friends component is not active, so no birthday notifications are sent. Enable Friend Connections in BuddyPress → Settings → Components, or turn Notify Friends Only off to notify all members."
+msgstr "„Nur Freunde benachrichtigen“ ist aktiv, aber die BuddyPress-Komponente Freunde ist nicht aktiviert, daher werden keine Geburtstagsbenachrichtigungen gesendet. Aktiviere Freundschaftsverbindungen unter BuddyPress → Einstellungen → Komponenten oder schalte „Nur Freunde benachrichtigen“ aus, um alle Mitglieder zu benachrichtigen."
+
+#: includes/admin/views/settings-notifications.php:49
+msgid "Birthday Notifications"
+msgstr "Geburtstags-Benachrichtigungen"
+
+#: includes/admin/views/settings-notifications.php:50
+msgid "Send members a BuddyPress notification so they know about a birthday and can send their wishes."
+msgstr "Sende Mitgliedern eine BuddyPress-Benachrichtigung, damit sie über einen Geburtstag wissen und ihre Glückwünsche senden können."
+
+#: includes/admin/views/settings-notifications.php:54
+msgid "Enable Notifications"
+msgstr "Benachrichtigungen aktivieren"
+
+#: includes/admin/views/settings-notifications.php:63
+msgid "Send BuddyPress notifications about member birthdays"
+msgstr "Sende BuddyPress-Benachrichtigungen über Mitgliedergeburtstage"
+
+#: includes/admin/views/settings-notifications.php:68
+msgid "Who to Notify"
+msgstr "Wen benachrichtigen"
+
+#: includes/admin/views/settings-notifications.php:76
+msgid "Only notify friends of the birthday member"
+msgstr "Benachrichtige nur Freunde des Mitglieds mit Geburtstag"
+
+#: includes/admin/views/settings-notifications.php:79
+msgid "If unchecked, all members are notified."
+msgstr "Wenn nicht aktiviert, werden alle Mitglieder benachrichtigt."
+
+#: includes/admin/views/settings-notifications.php:85
+msgid "Notification Text"
+msgstr "Benachrichtigungstext"
+
+#: includes/admin/views/settings-notifications.php:94
+msgid "Available placeholder: {name}"
+msgstr "Verfügbarer Platzhalter: {name}"
+
+#: includes/class-bp-birthdays-helpers.php:161
+msgid "Capricorn"
+msgstr "Steinbock"
+
+#: includes/class-bp-birthdays-helpers.php:162
+msgid "Aquarius"
+msgstr "Wassermann"
+
+#: includes/class-bp-birthdays-helpers.php:163
+msgid "Pisces"
+msgstr "Fische"
+
+#: includes/class-bp-birthdays-helpers.php:164
+msgid "Aries"
+msgstr "Widder"
+
+#: includes/class-bp-birthdays-helpers.php:165
+msgid "Taurus"
+msgstr "Stier"
+
+#: includes/class-bp-birthdays-helpers.php:166
+msgid "Gemini"
+msgstr "Zwillinge"
+
+#: includes/class-bp-birthdays-helpers.php:167
+msgid "Cancer"
+msgstr "Krebs"
+
+#: includes/class-bp-birthdays-helpers.php:168
+msgid "Leo"
+msgstr "Löwe"
+
+#: includes/class-bp-birthdays-helpers.php:169
+msgid "Virgo"
+msgstr "Jungfrau"
+
+#: includes/class-bp-birthdays-helpers.php:170
+msgid "Libra"
+msgstr "Waage"
+
+#: includes/class-bp-birthdays-helpers.php:171
+msgid "Scorpio"
+msgstr "Skorpion"
+
+#: includes/class-bp-birthdays-helpers.php:172
+msgid "Sagittarius"
+msgstr "Schütze"
+
+#: includes/class-bp-birthdays-notifications.php:156
+#: includes/class-bp-birthdays-notifications.php:158
+msgid "Birthday Celebrations"
+msgstr "Geburtstagsfeierlichkeiten"
+
+#. translators: %1$s: User display name with link.
+#: includes/class-bp-birthdays-notifications.php:183
+#, php-format
+msgid "%1$s posted a birthday celebration"
+msgstr "%1$s hat eine Geburtstagsfeierlichkeit gepostet"
+
+#: includes/class-bp-birthdays-notifications.php:199
+msgid "[{{{site.name}}}] Happy Birthday, {{{recipient.name}}}!"
+msgstr "[{{{site.name}}}] Alles Gute zum Geburtstag, {{{recipient.name}}}!"
+
+#: includes/class-bp-birthdays-notifications.php:205
+msgid "[{{{site.name}}}] {{birthdays.count}} Birthday(s) Today"
+msgstr "[{{{site.name}}}] {{birthdays.count}} Geburtstag(e) heute"
+
+#: includes/class-bp-birthdays-notifications.php:221
+msgid "Site admin receives a daily summary of member birthdays."
+msgstr "Website-Admin erhält eine tägliche Zusammenfassung der Mitgliedergeburtstage."
+
+#: includes/class-bp-birthdays-notifications.php:222
+msgid "A member receives a birthday greeting from the site."
+msgstr "Ein Mitglied erhält einen Geburtstagsgruß von der Website."
+
+#: includes/class-bp-birthdays-notifications.php:249
+#: includes/class-bp-birthdays-notifications.php:271
+#: includes/class-bp-birthdays-notifications.php:1139
+msgid "Happy Birthday!"
+msgstr "Alles Gute zum Geburtstag!"
+
+#: includes/class-bp-birthdays-notifications.php:251
+#: includes/class-bp-birthdays-notifications.php:273
+msgid "Wishing you a fantastic birthday filled with joy, laughter, and wonderful moments! The entire {{{site.name}}} community sends you warm birthday wishes on your special day."
+msgstr "Ich wünsche dir einen fantastischen Geburtstag voller Freude, Lachen und wunderbarer Momente! Die gesamte {{{site.name}}}-Gemeinde sendet dir herzliche Geburtstagsgrüße an deinem besonderen Tag."
+
+#: includes/class-bp-birthdays-notifications.php:253
+msgid "Cheers to turning <strong>{{{birthday.age}}}</strong>! May this new year of life bring you happiness and success."
+msgstr "Prost zum Eintritt in dein <strong>{{{birthday.age}}}</strong>. Lebensjahr! Möge das neue Jahr dir Glück und Erfolg bringen."
+
+#: includes/class-bp-birthdays-notifications.php:255
+msgid "Visit your profile to see birthday wishes from your friends:"
+msgstr "Besuche dein Profil, um Geburtstagsgrüße von deinen Freunden zu sehen:"
+
+#: includes/class-bp-birthdays-notifications.php:257
+msgid "View My Profile"
+msgstr "Mein Profil anzeigen"
+
+#: includes/class-bp-birthdays-notifications.php:259
+#: includes/class-bp-birthdays-notifications.php:279
+#: includes/class-bp-birthdays-notifications.php:1153
+msgid "Best wishes,"
+msgstr "Herzliche Grüße,"
+
+#: includes/class-bp-birthdays-notifications.php:260
+#: includes/class-bp-birthdays-notifications.php:280
+msgid "The {{{site.name}}} Team"
+msgstr "Das {{{site.name}}}-Team"
+
+#: includes/class-bp-birthdays-notifications.php:275
+msgid "Cheers to turning {{{birthday.age}}}! May this new year of life bring you happiness and success."
+msgstr "Prost zum Eintritt in dein {{{birthday.age}}}. Lebensjahr! Möge das neue Jahr dir Glück und Erfolg bringen."
+
+#: includes/class-bp-birthdays-notifications.php:277
+msgid "Visit your profile: {{{recipient.url}}}"
+msgstr "Besuche dein Profil: {{{recipient.url}}}"
+
+#: includes/class-bp-birthdays-notifications.php:291
+#: includes/class-bp-birthdays-notifications.php:311
+msgid "Hi Admin,"
+msgstr "Hallo Admin,"
+
+#: includes/class-bp-birthdays-notifications.php:293
+#: includes/class-bp-birthdays-notifications.php:313
+msgid "Here are the members celebrating their birthday today:"
+msgstr "Hier sind die Mitglieder, die heute Geburtstag feiern:"
+
+#: includes/class-bp-birthdays-notifications.php:297
+#: includes/class-bp-birthdays-notifications.php:317
+msgid "Consider sending them a personal birthday wish to make their day special!"
+msgstr "Erwäge, ihnen einen persönlichen Geburtstagsgruß zu senden, um ihren Tag besonders zu machen!"
+
+#: includes/class-bp-birthdays-notifications.php:299
+#: includes/class-bp-birthdays-notifications.php:319
+msgid "Best,"
+msgstr "Herzliche Grüße,"
+
+#: includes/class-bp-birthdays-notifications.php:300
+#: includes/class-bp-birthdays-notifications.php:320
+msgid "{{site.name}} Birthday System"
+msgstr "{{site.name}}-Geburtstagssystem"
+
+#. translators: %s: site name
+#: includes/class-bp-birthdays-notifications.php:1129
+#, php-format
+msgid "[%s] Happy Birthday!"
+msgstr "[%s] Alles Gute zum Geburtstag!"
+
+#. translators: %s: user name
+#: includes/class-bp-birthdays-notifications.php:1135
+#, php-format
+msgid "Hi %s,"
+msgstr "Hallo %s,"
+
+#. translators: %s: site name
+#: includes/class-bp-birthdays-notifications.php:1143
+#, php-format
+msgid "Wishing you a fantastic birthday! The entire %s community sends you warm birthday wishes."
+msgstr "Ich wünsche dir einen fantastischen Geburtstag! Die gesamte %s-Gemeinde sendet dir herzliche Geburtstagsgrüße."
+
+#. translators: %d: age
+#: includes/class-bp-birthdays-notifications.php:1149
+#, php-format
+msgid "Cheers to turning %d!"
+msgstr "Prost zum Eintritt in dein %d. Lebensjahr!"
+
+#. translators: %s: site name
+#: includes/class-bp-birthdays-notifications.php:1156
+#, php-format
+msgid "The %s Team"
+msgstr "Das %s-Team"
+
+#: includes/class-bp-birthdays-notifications.php:1726
+msgid "Someone"
+msgstr "Jemand"
+
+#. translators: %d: Age the person is turning.
+#: includes/class-bp-birthdays-notifications.php:1821
+#, php-format
+msgid "(Turning %d)"
+msgstr "(Wird %d)"
+
+#. translators: 1: Member display name, 2: Age the member is turning.
+#: includes/class-bp-birthdays-notifications.php:1830
+#, php-format
+msgid "%1$s (Turning %2$d)"
+msgstr "%1$s (wird %2$d Jahre alt)"
+
+#. translators: %1$d: birthday count, %2$s: site name
+#: includes/class-bp-birthdays-notifications.php:1860
+#, php-format
+msgid "[%2$s] %1$d Birthday(s) Today"
+msgstr "[%2$s] %1$d Geburtstag(e) heute"
+
+#: includes/class-bp-birthdays-notifications.php:1865
+msgid "Today's Birthdays"
+msgstr "Heutige Geburtstage"

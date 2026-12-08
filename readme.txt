@@ -9,7 +9,7 @@ Requires Plugins: buddypress
 Stable tag: 2.5.2
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
-Text Domain: buddypress-birthdays
+Text Domain: birthday-widget-for-buddypress
 Domain Path: /languages
 
 Show the upcoming birthdays of your BuddyPress members in a widget, block-widget area or shortcode, so your community never misses a celebration.

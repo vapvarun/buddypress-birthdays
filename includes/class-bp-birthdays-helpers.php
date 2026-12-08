@@ -158,18 +158,18 @@ class BP_Birthdays_Helpers {
 	 */
 	public static function get_zodiac_label( $name ) {
 		$labels = array(
-			'Capricorn'   => __( 'Capricorn', 'buddypress-birthdays' ),
-			'Aquarius'    => __( 'Aquarius', 'buddypress-birthdays' ),
-			'Pisces'      => __( 'Pisces', 'buddypress-birthdays' ),
-			'Aries'       => __( 'Aries', 'buddypress-birthdays' ),
-			'Taurus'      => __( 'Taurus', 'buddypress-birthdays' ),
-			'Gemini'      => __( 'Gemini', 'buddypress-birthdays' ),
-			'Cancer'      => __( 'Cancer', 'buddypress-birthdays' ),
-			'Leo'         => __( 'Leo', 'buddypress-birthdays' ),
-			'Virgo'       => __( 'Virgo', 'buddypress-birthdays' ),
-			'Libra'       => __( 'Libra', 'buddypress-birthdays' ),
-			'Scorpio'     => __( 'Scorpio', 'buddypress-birthdays' ),
-			'Sagittarius' => __( 'Sagittarius', 'buddypress-birthdays' ),
+			'Capricorn'   => __( 'Capricorn', 'birthday-widget-for-buddypress' ),
+			'Aquarius'    => __( 'Aquarius', 'birthday-widget-for-buddypress' ),
+			'Pisces'      => __( 'Pisces', 'birthday-widget-for-buddypress' ),
+			'Aries'       => __( 'Aries', 'birthday-widget-for-buddypress' ),
+			'Taurus'      => __( 'Taurus', 'birthday-widget-for-buddypress' ),
+			'Gemini'      => __( 'Gemini', 'birthday-widget-for-buddypress' ),
+			'Cancer'      => __( 'Cancer', 'birthday-widget-for-buddypress' ),
+			'Leo'         => __( 'Leo', 'birthday-widget-for-buddypress' ),
+			'Virgo'       => __( 'Virgo', 'birthday-widget-for-buddypress' ),
+			'Libra'       => __( 'Libra', 'birthday-widget-for-buddypress' ),
+			'Scorpio'     => __( 'Scorpio', 'birthday-widget-for-buddypress' ),
+			'Sagittarius' => __( 'Sagittarius', 'birthday-widget-for-buddypress' ),
 		);
 
 		return isset( $labels[ $name ] ) ? $labels[ $name ] : $name;
