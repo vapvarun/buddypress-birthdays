@@ -3,7 +3,7 @@
  * Plugin Name: Wbcom Designs - Birthday Widget for BuddyPress
  * Plugin URI: https://wbcomdesigns.com/downloads/buddypress-birthdays/
  * Description: Display upcoming birthdays with optimized performance and memory usage
- * Version: 2.5.2
+ * Version: 2.5.3
  * Author: Wbcom Designs
  * Author URI: https://wbcomdesigns.com/
  * Text Domain: birthday-widget-for-buddypress
@@ -29,7 +29,7 @@ if ( defined( 'BIRTHDAY_WIDGET_FOR_BUDDYPRESS_LOADED' ) ) {
 }
 define( 'BIRTHDAY_WIDGET_FOR_BUDDYPRESS_LOADED', __FILE__ );
 
-define( 'BIRTHDAY_WIDGET_VERSION', '2.5.2' );
+define( 'BIRTHDAY_WIDGET_VERSION', '2.5.3' );
 define( 'BIRTHDAY_WIDGET_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 define( 'BIRTHDAY_WIDGET_PLUGIN_PATH', plugin_dir_path( __FILE__ ) );
 

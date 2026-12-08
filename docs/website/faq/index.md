@@ -51,3 +51,7 @@ Yes. It works with BuddyBoss Platform, the BuddyBoss theme, and Youzify, and is 
 ## Does it add REST endpoints or a block?
 
 No. The plugin ships no REST API endpoints and no Gutenberg blocks. Use the widget (including the Legacy Widget block) or the shortcode.
+
+## Is the plugin translated?
+
+Yes. It ships French, German, Spanish, Italian and Brazilian Portuguese, and loads any language pack from translate.wordpress.org for the text domain `birthday-widget-for-buddypress`. Since 2.5.3 those language packs load; before 2.5.3 the plugin used a different text domain, so only the bundled languages appeared.
